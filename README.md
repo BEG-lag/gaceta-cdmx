@@ -18,6 +18,13 @@
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-eceee6?labelColor=0a0c10">
 </p>
 
+<!-- demo:start -->
+<p align="center">
+  <img src="assets/demo.gif" alt="Walk through the live site: the search bebidas alcoholicas, typed without the accent, finds alcohólicas; filtering by Alcaldía Tlalpan and by 2026 leaves 38 documents; the first, the order suspending alcohol sales in Parres El Guarda from Gaceta No. 2007 of 10 December 2026, opens the official PDF at page 12; last, the charts of documents per month and of the most active issuing bodies." width="100%">
+</p>
+<p align="center"><sub>Real walk through <a href="https://beg-lag.github.io/gaceta-cdmx/">the live site</a>, captured with <a href="scripts/demo.py"><code>scripts/demo.py</code></a>. <a href="assets/demo.mp4">MP4 version</a>.</sub></p>
+<!-- demo:end -->
+
 **gaceta-cdmx** is an open, living dataset of the table of contents of the *Gaceta Oficial de la
 Ciudad de México*, Mexico City's official gazette, where the city's laws, decrees, regulations,
 agreements, notices, tenders and court edicts are published. Twice a day, GitHub Actions queries
@@ -182,7 +189,7 @@ schema/          JSON Schema of a day file
 data/            the dataset (one JSON per day) and meta.json
 docs/            the GitHub Pages site, its indexes, and the notes terminos.md and fase-2.md
 tests/           tests: client, index, normalization, storage, site, dataset validation
-scripts/         banner.py (the banner chart is drawn from the data)
+scripts/         banner.py (the banner chart is drawn from the data) and demo.py (the GIF above)
 ```
 
 ## Phase 2: local laws

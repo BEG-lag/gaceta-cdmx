@@ -18,6 +18,13 @@
   <img alt="Licencia: MIT" src="https://img.shields.io/badge/licencia-MIT-eceee6?labelColor=0a0c10">
 </p>
 
+<!-- demo:start -->
+<p align="center">
+  <img src="assets/demo.gif" alt="Recorrido por el sitio en vivo: la búsqueda bebidas alcoholicas, escrita sin acento, encuentra alcohólicas; se filtra por Alcaldía Tlalpan y por 2026 y quedan 38 documentos; el primero, el acuerdo de suspensión de venta de bebidas alcohólicas en Parres El Guarda de la Gaceta No. 2007 del 10 de diciembre de 2026, abre el PDF oficial en su página 12; al final, las gráficas de documentos por mes y de las dependencias más activas." width="100%">
+</p>
+<p align="center"><sub>Recorrido real por <a href="https://beg-lag.github.io/gaceta-cdmx/">el sitio en vivo</a>, capturado con <a href="scripts/demo.py"><code>scripts/demo.py</code></a>. <a href="assets/demo.mp4">Versión MP4</a>.</sub></p>
+<!-- demo:end -->
+
 **gaceta-cdmx** es un dataset abierto y vivo del índice de la *Gaceta Oficial de la Ciudad de
 México*, donde se publican las leyes, decretos, reglamentos, acuerdos, avisos, licitaciones y
 edictos de la capital. Dos veces al día, GitHub Actions consulta el buscador oficial de la
@@ -182,7 +189,7 @@ schema/          JSON Schema de un archivo diario
 data/            el dataset (un JSON por día) y meta.json
 docs/            el sitio de GitHub Pages, sus índices y las notas terminos.md y fase-2.md
 tests/           pruebas: cliente, índice, normalización, guardado, sitio, validación del dataset
-scripts/         banner.py (la gráfica del banner se dibuja con los datos)
+scripts/         banner.py (la gráfica del banner se dibuja con los datos) y demo.py (el GIF de arriba)
 ```
 
 ## Fase 2: leyes locales

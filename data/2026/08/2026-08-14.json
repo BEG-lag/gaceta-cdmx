@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "date": "2026-08-14",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 8,
+  "issues": [
+    {"number": "1925", "catalog_number": "1925", "label": "Gaceta oficial", "kind": "ordinaria", "pages": 24, "has_index": true, "entries": 8, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf"}
+  ],
+  "entries": [
+    {"id": "d5d72c87ad-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Cultura de la Ciudad de México", "title": "Aviso por el cual se da a conocer la Actualización de Cuotas de Ingresos del Teatro de la Ciudad “Esperanza Iris” que se recauden por concepto de aprovechamientos que se generen mediante el mecanismo de aplicación automática para el ejercicio fiscal 2026", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf#page=3"},
+    {"id": "d5d72c87ad-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Movilidad de la Ciudad de México", "title": "Aviso por el que s e establece el proceso Anual de revista vehicular 2026, de las unidades que prestan los servicios de transporte de carga público, mercantil y privado, así como de pasajeros mercantil y privado de la Ciudad de México", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf#page=5"},
+    {"id": "d5d72c87ad-003", "issue": 0, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Iztapalapa", "title": "Aviso mediante el cual se da a conocer el bando 7 “Disposiciones para la institucionalización, protección y salvaguarda del distintivo internacional \"Ciudad árbol del mundo\"", "page": 12, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf#page=12"},
+    {"id": "d5d72c87ad-004", "issue": 0, "order": 4, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Secretaría de Gestión Integral del Agua de la Ciudad de México", "title": "Licitación pública internacional LPI/SEGIAGUA/009/2026, Adquisición de medidores de agua ultrasónicos de diferentes diámetros", "page": 14, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf#page=14"},
+    {"id": "d5d72c87ad-005", "issue": 0, "order": 5, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Iztapalapa", "title": "Licitaciones públicas nacionales números 3000-1116-046-26 y 3000-1116-047-26.- Convocatoria No. 008/26.- Contratación de obra pública a base precios unitarios por unidad de concepto de trabajo terminado", "page": 16, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf#page=16"},
+    {"id": "d5d72c87ad-006", "issue": 0, "order": 6, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Miguel Hidalgo", "title": "Licitación pública nacional No. 30001026-028-26.- Servicio de restauración del arco y entrada original a Polanco", "page": 19, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf#page=19"},
+    {"id": "d5d72c87ad-007", "issue": 0, "order": 7, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Fiscalía General de Justicia de la Ciudad de México", "title": "Licitación pública nacional No. LPN/FGJCDMX/DACS-036/2026.- Convocatoria No. 032-2026.- Contratación de los servicios de mantenimiento preventivo y/o correctivo a las torres y mástiles de telecomunicaciones", "page": 21, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf#page=21"},
+    {"id": "d5d72c87ad-008", "issue": 0, "order": 8, "section": null, "agency": null, "title": "Aviso", "page": 23, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d5d72c87ad6d8919afa6be8bb46220ba.pdf#page=23"}
+  ]
+}

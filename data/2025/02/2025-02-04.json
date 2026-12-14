@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "date": "2025-02-04",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1540", "catalog_number": "1540", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 40, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/86c230f2522569f2629822d6ca78be71.pdf"}
+  ],
+  "entries": [
+    {"id": "86c230f252-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Consejería Jurídica y de Servicios Legales", "title": "Aviso por el cual se dan a conocer las cuotas de ingresos de aplicación automática que deberán aplicar los centros generadores de la consejería jurídica y de servicios legales durante el ejercicio fiscal 2025", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/86c230f2522569f2629822d6ca78be71.pdf#page=4"},
+    {"id": "86c230f252-002", "issue": 0, "order": 2, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Heroico Cuerpo de Bomberos", "title": "Aviso por el cual se da a conocer el programa anual para el fomento del ahorro de energía eléctrica, agua potable, fotocopiado, materiales y útiles de impresión 2025", "page": 7, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/86c230f2522569f2629822d6ca78be71.pdf#page=7"},
+    {"id": "86c230f252-003", "issue": 0, "order": 3, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Instituto de Capacitación para el Trabajo de la Ciudad de México", "title": "Aviso por el cual se da a conocer el calendario presupuestario autorizado al Instituto de Capacitación para el Trabajo de la Ciudad de México, para el ejercicio fiscal 2025, comunicado por la Subsecretaría de Egresos de la Secretaría de Administración y Finanzas del Gobierno de la Ciudad de México", "page": 9, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/86c230f2522569f2629822d6ca78be71.pdf#page=9"},
+    {"id": "86c230f252-004", "issue": 0, "order": 4, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Sistema de Transporte Colectivo", "title": "Aviso por el cual se da a conocer el Programa Anual de Obras Públicas para el ejercicio presupuestal 2025", "page": 10, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/86c230f2522569f2629822d6ca78be71.pdf#page=10"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "date": "2026-02-05",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1793", "catalog_number": "1793", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 116, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ecf2bb1f056ae22bc616efe9ad033e5.pdf"}
+  ],
+  "entries": [
+    {"id": "9ecf2bb1f0-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno de la Ciudad de México", "title": "Decreto por el que se desincorpora de los bienes del régimen del dominio público de la Ciudad de México el inmueble ubicado en calle Alfonso toro sin número, esquina teniente Fausto Vega Santander, colonia Escuadrón 201, Alcaldía Iztapalapa, para su posterior donación a título gratuito a favor de los Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ecf2bb1f056ae22bc616efe9ad033e5.pdf#page=4"},
+    {"id": "9ecf2bb1f0-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México", "title": "Aviso por el que se dan a conocer las Reglas de operación del programa social denominado “Personas servidoras de la ciudad. Educación”, para el ejercicio 2026", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ecf2bb1f056ae22bc616efe9ad033e5.pdf#page=6"},
+    {"id": "9ecf2bb1f0-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría de Turismo de la Ciudad de México", "title": "Aviso por el que se da a conocer el Calendario presupuestal para el ejercicio fiscal 2026, comunicado por la Secretaría de Administración y Finanzas del Gobierno de la Ciudad de México", "page": 41, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ecf2bb1f056ae22bc616efe9ad033e5.pdf#page=41"},
+    {"id": "9ecf2bb1f0-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Consejería Jurídica y de Servicios Legales de la Ciudad de México", "title": "Aviso por el que se da a conocer la disolución del Convenio de Suplencia celebrado entre los Notarios Antonio López Aguirre, titular de la Notaría número 250 de la Ciudad de México y el Licenciado Adrián Moreno Rivera, titular de la Notaría número 126 de la Ciudad de México", "page": 42, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ecf2bb1f056ae22bc616efe9ad033e5.pdf#page=42"}
+  ]
+}

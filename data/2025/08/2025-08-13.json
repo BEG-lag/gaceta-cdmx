@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2025-08-13",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 6,
+  "issues": [
+    {"number": "1671", "catalog_number": "1671", "label": "GACETA OFICIAL", "kind": "ordinaria", "pages": 28, "has_index": true, "entries": 6, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c254507e9e9cda86f6d9c0d70f39eb93.pdf"}
+  ],
+  "entries": [
+    {"id": "c254507e9e-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Trabajo y Fomento al Empleo de la Ciudad de México", "title": "Convenio de Coordinación para la operación del Programa de Apoyo al Empleo, que celebran, por una parte, el Ejecutivo Federal, a través de la Secretaría del Trabajo y Previsión Social y, por la otra, el Gobierno de la Ciudad de México, suscrito el día 24 del mes de marzo de 2025", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c254507e9e9cda86f6d9c0d70f39eb93.pdf#page=3"},
+    {"id": "c254507e9e-002", "issue": 0, "order": 2, "section": "FIDEICOMISOS", "agency": "Fideicomiso Centro Histórico de la Ciudad de México", "title": "Aviso por el que se da a conocer el enlace electrónico donde podrá ser consultado su Manual Administrativo, con número de registro MA-FCH-25-5611D887", "page": 17, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c254507e9e9cda86f6d9c0d70f39eb93.pdf#page=17"},
+    {"id": "c254507e9e-003", "issue": 0, "order": 3, "section": "FIDEICOMISOS", "agency": "Fideicomiso Centro Histórico de la Ciudad de México", "title": "Aviso por el que se da a conocer el enlace electrónico donde podrán ser consultados los días inhábiles de su Unidad de Transparencia, correspondientes al ejercicio 2025 y enero 2026", "page": 18, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c254507e9e9cda86f6d9c0d70f39eb93.pdf#page=18"},
+    {"id": "c254507e9e-004", "issue": 0, "order": 4, "section": "FIDEICOMISOS", "agency": "Fideicomiso Centro Histórico de la Ciudad de México", "title": "Aviso por el que se da a conocer el enlace electrónico donde podrán ser consultados sus Lineamientos de austeridad y ahorro, correspondientes al ejercicio fiscal 2025", "page": 19, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c254507e9e9cda86f6d9c0d70f39eb93.pdf#page=19"},
+    {"id": "c254507e9e-005", "issue": 0, "order": 5, "section": "ALCALDÍAS", "agency": "Alcaldía La Magdalena Contreras", "title": "Aviso por el cual se dan a conocer los Lineamientos de la acción social denominada “Apoyo en especie para personas con discapacidad” para el ejercicio fiscal 2025", "page": 20, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c254507e9e9cda86f6d9c0d70f39eb93.pdf#page=20"},
+    {"id": "c254507e9e-006", "issue": 0, "order": 6, "section": null, "agency": null, "title": "Aviso", "page": 27, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c254507e9e9cda86f6d9c0d70f39eb93.pdf#page=27"}
+  ]
+}

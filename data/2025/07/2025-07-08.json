@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "date": "2025-07-08",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1645", "catalog_number": "1645", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 8, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/104282845d3d02b6e31f41c20a808e5b.pdf"},
+    {"number": "1645", "catalog_number": "1645", "label": "Anexo 1", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0360b5f5a068d701d890c1a71305392a.pdf"}
+  ],
+  "entries": [
+    {"id": "104282845d-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Administración y Finanzas de la Ciudad de México", "title": "Aviso por el cual se da a conocer el Manual de Integración y Funcionamiento del Subcomité de Adquisiciones, Arrendamientos y Prestación de Servicios de la Secretaría de Administración y Finanzas con número de registro MEO-SAAPS-SAF-25-5FBD4CC1", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/104282845d3d02b6e31f41c20a808e5b.pdf#page=3"},
+    {"id": "104282845d-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría del Medio Ambiente", "title": "Nota aclaratoria al Aviso por el cual se da a conocer las claves, conceptos, unidades de medida y cuotas que se aplicarán durante la vigencia de las “Reglas para la autorización, control y manejo de ingresos de aplicación automática” en el Centro Generador, Dirección de Áreas Naturales Protegidas y Áreas de Valor Ambiental, “Parque Ecológico Xochimilco”, de la Secretaría del Medio Ambiente, publicado en la Gaceta Oficial de la Ciudad de México, el 14 de febrero de 2025", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/104282845d3d02b6e31f41c20a808e5b.pdf#page=4"},
+    {"id": "104282845d-003", "issue": 0, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Gustavo A. Madero", "title": "Acuerdo mediante el cual se dan a conocer las modificaciones a los Lineamientos de Operación de la acción social denominada “Lecherías para el Bienestar GAM”, para el ejercicio fiscal 2025, publicados en la Gaceta Oficial de la Ciudad de México, el día 13 de mayo de 2025", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/104282845d3d02b6e31f41c20a808e5b.pdf#page=5"},
+    {"id": "104282845d-004", "issue": 0, "order": 4, "section": "SECCIÓN DE AVISOS", "agency": null, "title": "Notaría pública número dos del Estado de Tlaxcala (segunda publicación)", "page": 7, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/104282845d3d02b6e31f41c20a808e5b.pdf#page=7"}
+  ]
+}

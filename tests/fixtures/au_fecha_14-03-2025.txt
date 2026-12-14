@@ -1,0 +1,64 @@
+{"rs":[["outer",[{$u:'gHvVi1'},[
+['zul.grid.Grid','gHvVi1',{id:'grid',$$0onDataLoading:true,$$0onSwipe:true,$$0onTopPad:true,$$0onInnerWidth:true,$$0onAfterSize:true,$$0onRender:true,$$0onScrollPos:true,$$0onPageSize:true,height:'400px',autopaging:true,_nativebar:true,model:true,_topPad:0,emptyMessage:null,_totalSize:29,_offset:0,paginal:{$u:'gHvVj1'}},[
+['zul.mesh.Paging','gHvVj1',{$onPaging:true,$$0onAfterSize:true,$$0onSwipe:true,totalSize:29,pageSize:9,pageCount:4,detailed:true,autohide:true},[]],
+['zul.grid.Columns','gHvVk1',{$$0onAfterSize:true,$$0onSwipe:true},[
+['zul.grid.Column','gHvVl1',{visible:false,$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'CLAVE'},[]],
+['zul.grid.Column','gHvVm1',{$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'PUBLICACIÓN',align:'center'},[]],
+['zul.grid.Column','gHvVn1',{$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'NÚMERO',align:'center'},[]],
+['zul.grid.Column','gHvVo1',{$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'ÍNDICE',align:'center'},[]],
+['zul.grid.Column','gHvVp1',{$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'PDF',align:'center'},[]]]],
+['zul.grid.Rows','gHvVr1',{$$0onAfterSize:true,$$0onSwipe:true,_offset:0,visibleItemCount:29},[
+['zul.grid.Row','gHvVt1',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:0},[
+['zul.wgt.Label','gHvVi3',{$$0onAfterSize:true,$$0onSwipe:true,value:'Gaceta Ordinaria'},[]],
+['zul.wgt.Label','gHvVj3',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvVk3',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvVl3',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvVm3',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','gHvVx1',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:1},[
+['zul.wgt.Label','gHvVn3',{$$0onAfterSize:true,$$0onSwipe:true,value:'Anexo '},[]],
+['zul.wgt.Label','gHvVo3',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvVp3',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvVq3',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvVr3',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','gHvV12',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:2},[
+['zul.wgt.Label','gHvVs3',{$$0onAfterSize:true,$$0onSwipe:true,value:'Anexo '},[]],
+['zul.wgt.Label','gHvVt3',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvVu3',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvVv3',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvVw3',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','gHvV32',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:3},[
+['zul.wgt.Label','gHvVx3',{$$0onAfterSize:true,$$0onSwipe:true,value:'Anexo '},[]],
+['zul.wgt.Label','gHvVy3',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvVz3',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvV_4',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvV04',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','gHvV52',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:4},[
+['zul.wgt.Label','gHvV14',{$$0onAfterSize:true,$$0onSwipe:true,value:'Anexo '},[]],
+['zul.wgt.Label','gHvV24',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvV34',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvV44',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvV54',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','gHvV72',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:5},[
+['zul.wgt.Label','gHvV64',{$$0onAfterSize:true,$$0onSwipe:true,value:'Anexo '},[]],
+['zul.wgt.Label','gHvV74',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvV84',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvV94',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvVa4',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','gHvV92',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:6},[
+['zul.wgt.Label','gHvVb4',{$$0onAfterSize:true,$$0onSwipe:true,value:'Anexo '},[]],
+['zul.wgt.Label','gHvVc4',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvVd4',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvVe4',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvVf4',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','gHvVb2',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:7},[
+['zul.wgt.Label','gHvVg4',{$$0onAfterSize:true,$$0onSwipe:true,value:'Anexo '},[]],
+['zul.wgt.Label','gHvVh4',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvVi4',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvVj4',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvVk4',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','gHvVd2',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:8},[
+['zul.wgt.Label','gHvVl4',{$$0onAfterSize:true,$$0onSwipe:true,value:'Anexo '},[]],
+['zul.wgt.Label','gHvVm4',{$$0onAfterSize:true,$$0onSwipe:true,value:'2025-03-14'},[]],
+['zul.wgt.Label','gHvVn4',{$$0onAfterSize:true,$$0onSwipe:true,value:'1568 '},[]],
+['zul.wgt.Button','gHvVo4',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','gHvVp4',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]]]]],'paging']]]]],"rid":1}

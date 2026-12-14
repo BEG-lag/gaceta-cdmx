@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "date": "2025-08-31",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 2,
+  "issues": [
+    {"number": "1684", "catalog_number": "1684", "label": "gaceta oficial", "kind": "ordinaria", "pages": 76, "has_index": true, "entries": 2, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8a0d6c8bb077dfad91e42baeac20a060.pdf"}
+  ],
+  "entries": [
+    {"id": "8a0d6c8bb0-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno de la Ciudad de México", "title": "Decreto por el que se reforman diversas disposiciones de la Ley Orgánica del Poder Judicial de la Ciudad de México", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8a0d6c8bb077dfad91e42baeac20a060.pdf#page=3"},
+    {"id": "8a0d6c8bb0-002", "issue": 0, "order": 2, "section": null, "agency": null, "title": "Aviso", "page": 74, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8a0d6c8bb077dfad91e42baeac20a060.pdf#page=74"}
+  ]
+}

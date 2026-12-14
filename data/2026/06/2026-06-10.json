@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "date": "2026-06-10",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 6,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1877", "catalog_number": "1877", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 124, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/98ac03e51882569e9e75f7fb0169da3d.pdf"},
+    {"number": "1877", "catalog_number": "1877", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/1d7b89fd73e0edf93d50ca24a3e3e863.pdf"},
+    {"number": "1877", "catalog_number": "1877", "label": "Anexo II", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/eb1c79895499b1ee3bc8f89c7cd15cb3.pdf"},
+    {"number": "1877", "catalog_number": "1877", "label": "Anexo III", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2e624858fbfb7862a729503186ac9841.pdf"},
+    {"number": "1877", "catalog_number": "1877", "label": "Anexo IV", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/26e74cfbe1f2d40e45956eeb7f2c50f8.pdf"},
+    {"number": "1877", "catalog_number": "1877", "label": "GACETA OFICIAL NÚMERO 1877 TOMO I", "kind": "tomo", "pages": 20, "has_index": true, "entries": 1, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b8ffcb4fecc3a7dcb4b4333b0b7e4db8.pdf"}
+  ],
+  "entries": [
+    {"id": "98ac03e518-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría del Medio Ambiente de la Ciudad de México", "title": "Aviso por el que se da a conocer el Programa de manejo del área de valor ambiental de la Ciudad de México, con categoría de bosque urbano a la superficie conocida como “Parque ecológico Loreto y Peña Pobre”", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/98ac03e51882569e9e75f7fb0169da3d.pdf#page=5"},
+    {"id": "98ac03e518-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Seguridad Ciudadana de la Ciudad de México", "title": "Aviso por el que se da a conocer la habilitación temporal del inmueble que se indica, como instalación auxiliar adscrita administrativamente al Centro de Sanciones Administrativas y de Integración Social de la Ciudad de México", "page": 7, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/98ac03e51882569e9e75f7fb0169da3d.pdf#page=7"},
+    {"id": "98ac03e518-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría de Seguridad Ciudadana de la Ciudad de México", "title": "Acuerdo 30/2026 por el que se da a conocer el nombre completo y número de placa del personal policial de la Secretaría de Seguridad Ciudadana de la Ciudad de México, autorizado para expedir y firmar las boletas de tránsito o recibos emitidos por equipos electrónicos portátiles, así como aquellas emitidas mediante sistemas tecnológicos, con motivo de infracciones a las disposiciones en materia de tránsito, aplicables en la Ciudad de México", "page": 9, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/98ac03e51882569e9e75f7fb0169da3d.pdf#page=9"},
+    {"id": "98ac03e518-004", "issue": 0, "order": 4, "section": "ALCALDÍAS", "agency": "Alcaldía Azcapotzalco", "title": "Aviso por el que se dan a conocer las Reglas de operación del programa social denominado “Mujeres cuidadoras: tú cuidas, Azcapo te cuida 2026”", "page": 36, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/98ac03e51882569e9e75f7fb0169da3d.pdf#page=36"},
+    {"id": "b8ffcb4fec-001", "issue": 5, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Cultura de la Ciudad de México Acuerdo por el que se modifica el aviso por el cual se dan a conocer las Reglas de operación", "title": "del programa social denominado “Artistas de base comunitaria de la Ciudad de México, ABC 2026” publicado en la Gaceta Oficial de la Ciudad de México No.1792, el 04 de febrero de 2026", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b8ffcb4fecc3a7dcb4b4333b0b7e4db8.pdf#page=2"}
+  ]
+}

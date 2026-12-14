@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "date": "2026-07-04",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 1,
+  "issues": [
+    {"number": "1895", "catalog_number": "1895", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 4, "has_index": true, "entries": 1, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/080f49744d1fb76ffa2448b6cd7dff58.pdf"}
+  ],
+  "entries": [
+    {"id": "080f49744d-001", "issue": 0, "order": 1, "section": "ALCALDÍAS", "agency": "Alcaldía Álvaro Obregón", "title": "Acuerdo por el que se establece la suspensión de actividades relacionadas con la venta de bebidas alcohólicas en todas sus graduaciones en los establecimientos mercantiles y vía pública, en las colonias: Progreso Tizapán, Tizapán san ángel, La Otra Banda, Jardines del Pedregal, Chimalistac, San Ángel, San Ángel Inn, Guadalupe Inn, Florida y Loreto en la demarcación territorial Álvaro Obregón, durante los días indicados, con motivo de la “Celebración del partido de fútbol entre México e Inglaterra, en el marco del Mundial de Fútbol Soccer 2026”", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/080f49744d1fb76ffa2448b6cd7dff58.pdf#page=2"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-05-11",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 6,
+  "issues": [
+    {"number": "1855", "catalog_number": "1855", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 52, "has_index": true, "entries": 6, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/62346fc6c4ab59a85e78c135d79c719e.pdf"},
+    {"number": "1855", "catalog_number": "1855", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/071742577306ce36d373014b133779ab.pdf"}
+  ],
+  "entries": [
+    {"id": "62346fc6c4-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México", "title": "Aviso por el cual se da a conocer la Convocatoria General 2026 para presentar proyectos en materia de ciencia, humanidades, tecnología e innovación social", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/62346fc6c4ab59a85e78c135d79c719e.pdf#page=3"},
+    {"id": "62346fc6c4-002", "issue": 0, "order": 2, "section": "ÓRGANOS DESCONCENTRADOS", "agency": "Junta de Asistencia Privada de la Ciudad de México", "title": "Acuerdo por el que se Delegan en la persona titular de la dirección de programas asistenciales de la Junta de Asistencia Privada de la Ciudad de México las facultades que se indican en materia de visitas de inspección y supervisión, vigilancia, verificación, evaluación y seguimiento asistencial a instituciones de asistencia privada", "page": 34, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/62346fc6c4ab59a85e78c135d79c719e.pdf#page=34"},
+    {"id": "62346fc6c4-003", "issue": 0, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Benito Juárez", "title": "Aviso por el cual se dan a conocer las Reglas de operación del programa social denominado “Imagen urbana, orgullo BJ”, correspondiente al ejercicio fiscal 2026", "page": 37, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/62346fc6c4ab59a85e78c135d79c719e.pdf#page=37"},
+    {"id": "62346fc6c4-004", "issue": 0, "order": 4, "section": "ALCALDÍAS", "agency": "Alcaldía Milpa Alta", "title": "Aviso por el cual se dan a conocer los Lineamientos de operación de la acción social denominada “Luchando por la vida”, que se llevará a cabo en la Alcaldía Milpa Alta, a través de la dirección general de bienestar social para el ejercicio fiscal 2026", "page": 38, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/62346fc6c4ab59a85e78c135d79c719e.pdf#page=38"},
+    {"id": "62346fc6c4-005", "issue": 0, "order": 5, "section": "EDICTOS", "agency": null, "title": "Acción pública.- Expediente número TJ/V-90113/2024 (segunda publicación)", "page": 50, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/62346fc6c4ab59a85e78c135d79c719e.pdf#page=50"},
+    {"id": "62346fc6c4-006", "issue": 0, "order": 6, "section": null, "agency": null, "title": "Aviso", "page": 51, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/62346fc6c4ab59a85e78c135d79c719e.pdf#page=51"}
+  ]
+}

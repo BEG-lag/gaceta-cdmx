@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2026-02-09",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1795", "catalog_number": "1795", "label": "Gaceta oficial", "kind": "ordinaria", "pages": 32, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b742fd59a42fd36b315cd6cc6e0c123e.pdf"},
+    {"number": "1795", "catalog_number": "1795", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/a4082567f029f1f63f74f6ec45e3c429.pdf"}
+  ],
+  "entries": [
+    {"id": "b742fd59a4-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Seguridad Ciudadana de la Ciudad de México", "title": "Aviso por el que se dan a conocer los Lineamientos en materia de austeridad y racionalidad, para la aplicación del gasto autorizado a la Policía Auxiliar de la Secretaría, para el ejercicio fiscal 2026", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b742fd59a42fd36b315cd6cc6e0c123e.pdf#page=3"},
+    {"id": "b742fd59a4-002", "issue": 0, "order": 2, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Instituto para la Seguridad de las Construcciones de la Ciudad de México", "title": "Aviso por el cual se da a conocer el formato electrónico para recabar propuestas técnicas de revisión de las Normas Técnicas Complementarias con comentarios vigentes, publicadas el 06 de noviembre de 2023 y 12 de diciembre de 2024", "page": 10, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b742fd59a42fd36b315cd6cc6e0c123e.pdf#page=10"},
+    {"id": "b742fd59a4-003", "issue": 0, "order": 3, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Metrobús Organismo Público Descentralizado de la Ciudad de México", "title": "Aviso por el que se hace del conocimiento público los días inhábiles de la Unidad de Transparencia de Metrobús", "page": 11, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b742fd59a42fd36b315cd6cc6e0c123e.pdf#page=11"},
+    {"id": "b742fd59a4-004", "issue": 0, "order": 4, "section": "ORGANISMOS AUTÓNOMOS", "agency": "Consejo de Evaluación de la Ciudad de México", "title": "Aviso por el que se da a conocer la modificación al Programa Anual de Evaluaciones 2025", "page": 13, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b742fd59a42fd36b315cd6cc6e0c123e.pdf#page=13"},
+    {"id": "b742fd59a4-005", "issue": 0, "order": 5, "section": "ORGANISMOS AUTÓNOMOS", "agency": "Consejo de Evaluación de la Ciudad de México", "title": "Aviso por el que se da a conocer el Programa Anual de Evaluaciones Externas 2026", "page": 14, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b742fd59a42fd36b315cd6cc6e0c123e.pdf#page=14"}
+  ]
+}

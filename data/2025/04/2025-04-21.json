@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "date": "2025-04-21",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 12,
+  "issues": [
+    {"number": "1591", "catalog_number": "1591", "label": "GACETA OFICIAL", "kind": "ordinaria", "pages": 44, "has_index": true, "entries": 12, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf"}
+  ],
+  "entries": [
+    {"id": "ca000e48e9-001", "issue": 0, "order": 1, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Planta Productora de Mezclas Asfálticas de la Ciudad de México", "title": "Licitación pública nacional número LPN/PPMA/009/2025.- Convocatoria 004.- Contratación para el suministro de roca basáltica de origen volcánico", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=3"},
+    {"id": "ca000e48e9-002", "issue": 0, "order": 2, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Álvaro Obregón", "title": "Licitación pública nacional número 30001133-001-25.- Convocatoria N°. 001/25.- Contratación de obra pública en modalidad de precios unitarios por unidad de concepto terminado para llevar a cabo la rehabilitación de la superficie de rodamiento (repavimentación)", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=5"},
+    {"id": "ca000e48e9-003", "issue": 0, "order": 3, "section": "EDICTOS", "agency": null, "title": "Juicio de Extinción de Dominio.- Expediente número 4/2025-IV (tercera publicación)", "page": 8, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=8"},
+    {"id": "ca000e48e9-004", "issue": 0, "order": 4, "section": "EDICTOS", "agency": null, "title": "Juicio de Extinción de Dominio.- Expediente número 119/2025 (primera publicación)", "page": 9, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=9"},
+    {"id": "ca000e48e9-005", "issue": 0, "order": 5, "section": "EDICTOS", "agency": null, "title": "Juicio de Extinción de Dominio.- Expediente número 120/2025 (primera publicación)", "page": 13, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=13"},
+    {"id": "ca000e48e9-006", "issue": 0, "order": 6, "section": "EDICTOS", "agency": null, "title": "Juicio de Extinción de Dominio.- Expediente número 217/2021 (primera publicación)", "page": 17, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=17"},
+    {"id": "ca000e48e9-007", "issue": 0, "order": 7, "section": "EDICTOS", "agency": null, "title": "Juicio de Extinción de Dominio.- Expediente número 249/2025 (primera publicación)", "page": 25, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=25"},
+    {"id": "ca000e48e9-008", "issue": 0, "order": 8, "section": "EDICTOS", "agency": null, "title": "Juicio de Extinción de Dominio.- Expediente número 256/2022 (primera publicación)", "page": 29, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=29"},
+    {"id": "ca000e48e9-009", "issue": 0, "order": 9, "section": "EDICTOS", "agency": null, "title": "Juicio de Extinción de Dominio.- Expediente número 970/2024 (primera publicación)", "page": 34, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=34"},
+    {"id": "ca000e48e9-010", "issue": 0, "order": 10, "section": "EDICTOS", "agency": null, "title": "Juicio Especial de Extinción de Dominio.- Expediente número 976/2024 (primera publicación)", "page": 38, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=38"},
+    {"id": "ca000e48e9-011", "issue": 0, "order": 11, "section": "EDICTOS", "agency": null, "title": "Juicio ejecutivo mercantil.- Expediente número 1295/2024 (primera publicación)", "page": 42, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=42"},
+    {"id": "ca000e48e9-012", "issue": 0, "order": 12, "section": null, "agency": null, "title": "Aviso", "page": 43, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ca000e48e9b6c0b74efee5e3ca1798bc.pdf#page=43"}
+  ]
+}

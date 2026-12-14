@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-10",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 7,
+  "issues": [
+    {"number": "1944", "catalog_number": "1944", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 20, "has_index": true, "entries": 7, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0ddc150442d2aa04fa72f58ba76c4d8d.pdf"},
+    {"number": "1944", "catalog_number": "1944", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b13a03064a4df0502685723346710296.pdf"}
+  ],
+  "entries": [
+    {"id": "0ddc150442-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Pueblos y Barrios Originarios y Comunidades Indígenas Residentes de la Ciudad de México", "title": "Aviso por el cual se da a conocer la modificación a las Reglas de operación del programa social denominado “Tohueyimati. Orgullo indígena, 2026” publicadas el 06 de agosto de 2026 en la Gaceta Oficial de la Ciudad de México, número 1919", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0ddc150442d2aa04fa72f58ba76c4d8d.pdf#page=3"},
+    {"id": "0ddc150442-002", "issue": 0, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía Azcapotzalco", "title": "Aviso por el cual se da a conocer su Manual administrativo, con número de registro MA-AZC-26-67354CE", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0ddc150442d2aa04fa72f58ba76c4d8d.pdf#page=5"},
+    {"id": "0ddc150442-003", "issue": 0, "order": 3, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Secretaría de Cultura de la Ciudad de México", "title": "Licitación pública nacional No. CULTURA/LPN/10/2026.- Contratación del servicio integral para llevar a cabo la realización de los festivales, fiestas conciertos y eventos culturales en territorio de la Ciudad de México", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0ddc150442d2aa04fa72f58ba76c4d8d.pdf#page=6"},
+    {"id": "0ddc150442-004", "issue": 0, "order": 4, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Cuauhtémoc", "title": "Aviso de fallo de Licitaciones del ejercicio 2026 números 30001021-012-26, 30001021-013-26, 30001021-014- 26, 30001021-015-26, 30001021-016-26, 30001021-017-26, 30001021-018-26, 30001021-019-26, 30001021- 020-26, 30001021-021-26, 30001021-022-26, 30001021-023-26, 30001021-024-26, 30001021-025-26 y 30001021-026-26", "page": 8, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0ddc150442d2aa04fa72f58ba76c4d8d.pdf#page=8"},
+    {"id": "0ddc150442-005", "issue": 0, "order": 5, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Gustavo A. Madero", "title": "Licitaciones públicas nacionales números 30001098-010-26, 30001098-011-26 y 30001098-012-26.- Convocatoria No. 006.- Contratación para la rehabilitación de espacio público, rehabilitación del parque público, así como la construcción de parque público", "page": 14, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0ddc150442d2aa04fa72f58ba76c4d8d.pdf#page=14"},
+    {"id": "0ddc150442-006", "issue": 0, "order": 6, "section": "EDICTOS", "agency": null, "title": "Juicio de extinción de dominio.- Expediente número 27/2026-II (tercera publicación)", "page": 18, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0ddc150442d2aa04fa72f58ba76c4d8d.pdf#page=18"},
+    {"id": "0ddc150442-007", "issue": 0, "order": 7, "section": null, "agency": null, "title": "Aviso", "page": 19, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0ddc150442d2aa04fa72f58ba76c4d8d.pdf#page=19"}
+  ]
+}

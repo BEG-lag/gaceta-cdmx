@@ -1,0 +1,72 @@
+name: Update dataset
+
+# Mexico City has used UTC-6 all year since 2022 (no daylight saving time).
+# The Consejería usually uploads each Gaceta the night before its date (between 21:00 and
+# 22:30 in Mexico City) and sometimes adds a Bis or an annex during the day:
+#   06:30 UTC = 00:30 in Mexico City, after the night upload.
+#   19:30 UTC = 13:30 in Mexico City, after daytime additions.
+# Each run re-checks the last 4 days, so late additions and corrections are picked up.
+# PDFs already read are reused, so only new PDFs are downloaded.
+on:
+  schedule:
+    - cron: "30 6 * * *"
+    - cron: "30 19 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back to re-check (including today)"
+        default: "4"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dataset
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+
+      - name: Fetch new issues from the Gaceta search app
+        run: uv run --frozen gaceta-cdmx update --days "${{ inputs.days || '4' }}"
+
+      - name: Validate the dataset
+        run: uv run --frozen pytest -q tests/test_dataset.py tests/test_site_files.py
+
+      - name: Commit if anything changed
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          if git diff --cached --quiet; then
+            echo "No changes in the Gaceta index."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          last=$(jq -r .last_publication data/meta.json)
+          number=$(jq -r .last_number data/meta.json)
+          entries=$(jq -r .entries data/meta.json)
+          git commit -m "chore(data): update Gaceta index through ${last}, No. ${number} (${entries} entries)"
+          git pull --rebase origin main
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

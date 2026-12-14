@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/BEG-lag/gaceta-cdmx/main/schema/day.schema.json",
+  "title": "Gaceta Oficial de la Ciudad de México: one day",
+  "description": "Every PDF of the Gaceta Oficial de la Ciudad de México published on one date, as listed by the Consejería Jurídica search app, and the table of contents printed in each one. Stored as data/YYYY/MM/YYYY-MM-DD.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "date",
+    "source",
+    "total_issues",
+    "total_entries",
+    "issues",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "date": {
+      "description": "Publication date (ISO 8601), as the search app lists it.",
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "source": {
+      "description": "Search app the record was built from.",
+      "const": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul"
+    },
+    "total_issues": {
+      "description": "Number of PDFs listed that day, annexes included. Equals the length of issues.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "total_entries": {
+      "description": "Number of table of contents entries. Equals the length of entries.",
+      "type": "integer",
+      "minimum": 0
+    },
+    "issues": {
+      "description": "PDFs listed that day, in the order of the search app.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/issue"
+      }
+    },
+    "entries": {
+      "description": "Every entry of every table of contents, by issue and then in printed order.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    }
+  },
+  "$defs": {
+    "number": {
+      "description": "Issue number, for example \"2008\", \"2005 Bis\" or \"1557 Ter\".",
+      "type": "string",
+      "pattern": "^\\d{1,5}( (Bis|Ter)( [A-Z])?)?$"
+    },
+    "issue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "number",
+        "catalog_number",
+        "label",
+        "kind",
+        "pages",
+        "has_index",
+        "entries",
+        "pdf_url"
+      ],
+      "properties": {
+        "number": {
+          "description": "Number printed on the first page of the PDF (No. 2008). Annexes are not read and take the printed number of their main issue. Falls back to catalog_number when the header cannot be read.",
+          "$ref": "#/$defs/number"
+        },
+        "catalog_number": {
+          "description": "Number the search app shows. It is kept because it has differed from the printed one (one higher on 27 February 2026 and from 8 December 2026).",
+          "type": "string",
+          "pattern": "^\\d{1,5}( ?[A-Za-z]+)?$"
+        },
+        "label": {
+          "description": "Description the search app shows, whitespace normalized (\"Gaceta ordinaria\", \"Gaceta Oficial Bis\", \"Anexo I\", \"GACETA TOMO I 1880\").",
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "description": "Derived from the label and the printed number: ordinaria, bis, ter, tomo, extraordinaria or anexo.",
+          "enum": ["ordinaria", "bis", "ter", "tomo", "extraordinaria", "anexo"]
+        },
+        "pages": {
+          "description": "Pages in the PDF; null for annexes, which are not downloaded.",
+          "type": ["integer", "null"],
+          "minimum": 0
+        },
+        "has_index": {
+          "description": "Whether the first page carries a table of contents (Í N D I C E).",
+          "type": "boolean"
+        },
+        "entries": {
+          "description": "How many entries of entries[] come from this PDF.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "pdf_url": {
+          "description": "Official PDF on data.consejeria.cdmx.gob.mx.",
+          "type": "string",
+          "pattern": "^https://data\\.consejeria\\.cdmx\\.gob\\.mx/portal_old/uploads/gacetas/[A-Za-z0-9_-]+\\.pdf$"
+        }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "issue", "order", "section", "agency", "title", "page", "url"],
+      "properties": {
+        "id": {
+          "description": "Stable id: the first 10 characters of the PDF file name (a hash; for the few PDFs not named with one, of a SHA-1 of the name) and the 3-digit order of the entry in its index.",
+          "type": "string",
+          "pattern": "^[0-9a-f]{10}-\\d{3}$"
+        },
+        "issue": {
+          "description": "Position of the PDF in issues[] (0-based).",
+          "type": "integer",
+          "minimum": 0
+        },
+        "order": {
+          "description": "1-based position in the printed index of that PDF.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "section": {
+          "description": "Section heading printed in the index, letter spacing removed (PODER EJECUTIVO, ALCALDÍAS, ORGANISMOS AUTÓNOMOS, CONVOCATORIAS DE LICITACIÓN Y FALLOS, EDICTOS, SECCIÓN DE AVISOS...). Null for the closing notice to readers.",
+          "type": ["string", "null"]
+        },
+        "agency": {
+          "description": "Issuing body printed above the entry (dependencia, alcaldía, órgano). Null when the section has none, as in edictos and avisos.",
+          "type": ["string", "null"]
+        },
+        "title": {
+          "description": "Title as printed in the index, lines joined and whitespace normalized, page number removed.",
+          "type": "string",
+          "minLength": 1
+        },
+        "page": {
+          "description": "Page where the document starts, as printed in the index; null if the index gives none.",
+          "type": ["integer", "null"],
+          "minimum": 1
+        },
+        "url": {
+          "description": "PDF URL with a #page= fragment when the page is known.",
+          "type": "string",
+          "pattern": "^https://data\\.consejeria\\.cdmx\\.gob\\.mx/portal_old/uploads/gacetas/[A-Za-z0-9_-]+\\.pdf(#page=\\d+)?$"
+        }
+      }
+    }
+  }
+}

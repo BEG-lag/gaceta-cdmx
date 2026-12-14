@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2025-12-29",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1767", "catalog_number": "1767", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 52, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ec9f2374156d4da57098383375fdbe0a.pdf"},
+    {"number": "1767", "catalog_number": "1767", "label": "Anexo", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9a5fd9701d6121dcb84b9b90086fc0fe.pdf"}
+  ],
+  "entries": [
+    {"id": "ec9f237415-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Trabajo y Fomento al Empleo", "title": "Tercer Aviso por el que se modifican las Reglas de operación del programa social \"Seguro de Desempleo\" y subprograma “Seguro de Desempleo del Bienestar” de la Ciudad de México, 2025", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ec9f2374156d4da57098383375fdbe0a.pdf#page=3"},
+    {"id": "ec9f237415-002", "issue": 0, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía Benito Juárez", "title": "Aviso por el cual se da a conocer el manual de integración y funcionamiento del Comité de Ética de la Alcaldía Benito Juárez", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ec9f2374156d4da57098383375fdbe0a.pdf#page=6"},
+    {"id": "ec9f237415-003", "issue": 0, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Iztapalapa", "title": "Acuerdo por el que se crea el Sistema de Datos Personales denominado “Denunciantes y solicitantes de consultas en materia de conflictos de intereses”", "page": 7, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ec9f2374156d4da57098383375fdbe0a.pdf#page=7"},
+    {"id": "ec9f237415-004", "issue": 0, "order": 4, "section": "ALCALDÍAS", "agency": "Alcaldía Iztapalapa", "title": "Nota Aclaratoria al Aviso por el que se dan a conocer las reglas de operación del programa social “Apoyo para la preservación del patrimonio cultural en Iztapalapa: mayordomías, sociedades, capilleros y fiscales, 2025” publicado en la Gaceta Oficial de la Ciudad de México número 1738 Bis Tomo I de fecha 14 de noviembre de 2025", "page": 12, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ec9f2374156d4da57098383375fdbe0a.pdf#page=12"},
+    {"id": "ec9f237415-005", "issue": 0, "order": 5, "section": "ALCALDÍAS", "agency": "Alcaldía Milpa Alta", "title": "Aviso por el que se da a conocer el Código de Conducta de la Alcaldía Milpa Alta", "page": 15, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ec9f2374156d4da57098383375fdbe0a.pdf#page=15"}
+  ]
+}

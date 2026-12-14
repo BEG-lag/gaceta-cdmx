@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2025-12-30",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 3,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1768", "catalog_number": "1768", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 40, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b2dc7a38cacb990475db74b9f023d8a9.pdf"},
+    {"number": "1768", "catalog_number": "1768", "label": "Anexo 1", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/7e6acbce138ef606ad5cc309c013d717.pdf"},
+    {"number": "1768", "catalog_number": "1768", "label": "Anexo 2", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/efeb7b5b4bd50a968944aa3e2973087f.pdf"}
+  ],
+  "entries": [
+    {"id": "b2dc7a38ca-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno", "title": "Decreto por el que se adiciona una fracción III Bis 1 al artículo 12 de la Ley de Protección y Bienestar de los Animales de la Ciudad de México", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b2dc7a38cacb990475db74b9f023d8a9.pdf#page=4"},
+    {"id": "b2dc7a38ca-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno", "title": "Decreto por el que se reforma la fracción XVIII del artículo 7 de la Ley de Educación de la Ciudad de México, en materia de fortalecimiento de la educación física", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b2dc7a38cacb990475db74b9f023d8a9.pdf#page=5"},
+    {"id": "b2dc7a38ca-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría de Administración y Finanzas de la Ciudad de México", "title": "Aviso por el que se dan a conocer las tasas de recargos vigentes durante el mes de enero de 2026", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b2dc7a38cacb990475db74b9f023d8a9.pdf#page=6"},
+    {"id": "b2dc7a38ca-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Secretaría de las Mujeres de la Ciudad de México", "title": "Aviso por el que se da a conocer el enlace electrónico donde podrá ser consultado el anexo técnico para la obtención y aplicación de recursos destinados a las acciones de coadyuvancia para las declaratorias de alerta de violencia de género contra las mujeres en estados y municipios, para el ejercicio fiscal 2025", "page": 7, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b2dc7a38cacb990475db74b9f023d8a9.pdf#page=7"},
+    {"id": "b2dc7a38ca-005", "issue": 0, "order": 5, "section": "PODER EJECUTIVO", "agency": "Secretaría de Obras y Servicios de la Ciudad de México", "title": "Acuerdo por el cual se habilitan días y horas inhábiles para realizar los procedimientos administrativos en materia de adquisiciones a cargo de la Dirección General de Administración y Finanzas en la Secretaría de Obras y Servicios de la Ciudad de México", "page": 9, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b2dc7a38cacb990475db74b9f023d8a9.pdf#page=9"}
+  ]
+}

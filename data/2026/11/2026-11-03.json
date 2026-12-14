@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-03",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 6,
+  "issues": [
+    {"number": "1981", "catalog_number": "1981", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e79d0c65e5215cc9fd5e02fd612343b6.pdf"},
+    {"number": "1981", "catalog_number": "1981", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 16, "has_index": true, "entries": 6, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e45c7ba087658838aceb7cefee3a6dee.pdf"}
+  ],
+  "entries": [
+    {"id": "e45c7ba087-001", "issue": 1, "order": 1, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Instituto Local de la Infraestructura Física Educativa de la Ciudad de México", "title": "Aviso por el cual se da a conocer la modificación al Programa Anual de Obra Pública 2026", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e45c7ba087658838aceb7cefee3a6dee.pdf#page=3"},
+    {"id": "e45c7ba087-002", "issue": 1, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía Iztapalapa", "title": "Aviso por el que se adiciona al diverso por el que se dan a conocer las Reglas de operación del programa social denominado “Iztapalapa orgullosamente deportista 2026”, publicado en la Gaceta Oficial de la Ciudad de México, número 1877, de fecha 10 de junio de 2026", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e45c7ba087658838aceb7cefee3a6dee.pdf#page=6"},
+    {"id": "e45c7ba087-003", "issue": 1, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Iztapalapa", "title": "Aviso por el que se da a conocer el Manual de integración y funcionamiento del Comité de Adquisiciones, Arrendamientos y Prestación de Servicios de la Alcaldía Iztapalapa con número de registro MEO-CAAPS-IZP- 26-62A5734E", "page": 8, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e45c7ba087658838aceb7cefee3a6dee.pdf#page=8"},
+    {"id": "e45c7ba087-004", "issue": 1, "order": 4, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Fiscalía General de Justicia de la Ciudad de México", "title": "Licitaciones públicas nacionales números. LPN/FGJCDMX/DACS-053/2026, LPN/FGJCDMX/DACS-054/2026, LPN/FGJCDMX/DACS-055/2026, LPN/FGJCDMX/DACS-056/2026 y LPN/FGJCDMX/DACS-057/2026.- Convocatoria múltiple No. 046-2026.- Contratación del servicio de mantenimiento preventivo, mantenimiento correctivo y suministro de equipos del sistema de videovigilancia de la Fiscalía General de Justicia de la Ciudad de México, contratación de los servicios de recarga y mantenimiento preventivo y/o correctivo a extintores, contratación del servicio de integración e implementación tecnológica para el sistema integral de gestión de expedientes de la Fiscalía General de Justicia de la Ciudad de México, contratación del servicio de digitalización de carpetas de investigación y averiguaciones previas de la Fiscalía General de Justicia de la Ciudad de México y contratación del servicio de blindaje y equipamiento de configuración encubierta de vehículo tipo SUV", "page": 10, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e45c7ba087658838aceb7cefee3a6dee.pdf#page=10"},
+    {"id": "e45c7ba087-005", "issue": 1, "order": 5, "section": "SECCIÓN DE AVISOS", "agency": null, "title": "Representaciones Mex.-América, S.A. de C.V", "page": 13, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e45c7ba087658838aceb7cefee3a6dee.pdf#page=13"},
+    {"id": "e45c7ba087-006", "issue": 1, "order": 6, "section": null, "agency": null, "title": "Aviso", "page": 14, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e45c7ba087658838aceb7cefee3a6dee.pdf#page=14"}
+  ]
+}

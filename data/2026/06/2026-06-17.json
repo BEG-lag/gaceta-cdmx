@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2026-06-17",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 6,
+  "issues": [
+    {"number": "1882", "catalog_number": "1882", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 20, "has_index": true, "entries": 6, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ed63808cc99a15cacc36b0cf2c11050.pdf"}
+  ],
+  "entries": [
+    {"id": "9ed63808cc-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Administración y Finanzas de la Ciudad de México", "title": "Programa General de Regularización Fiscal para la escrituración e individualización de las cuentas prediales de locales destinados a plazas, bazares y regularización de corredores comerciales, así como de los cajones de estacionamiento correspondientes, construidos, rehabilitados, adaptados o financiados por el FONDECO-DF, por si o a través de los Fideicomisos en los que actúe como fideicomitente o fideicomisario", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ed63808cc99a15cacc36b0cf2c11050.pdf#page=3"},
+    {"id": "9ed63808cc-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México", "title": "Acuerdo por el que se suspenden los términos inherentes a los procedimientos administrativos y trámites ante la Secretaría de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México, durante los días que se indican", "page": 8, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ed63808cc99a15cacc36b0cf2c11050.pdf#page=8"},
+    {"id": "9ed63808cc-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Consejería Jurídica y de Servicios Legales del Gobierno de la Ciudad de México", "title": "Aviso por el que se da a conocer la designación y revocación de servidores públicos de la Administración Pública de la Ciudad de México, como apoderados generales para la defensa Jurídica de la misma, respecto de la Dependencia, Unidad Administrativa u Órgano Desconcentrado al que se encuentren adscritos", "page": 11, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ed63808cc99a15cacc36b0cf2c11050.pdf#page=11"},
+    {"id": "9ed63808cc-004", "issue": 0, "order": 4, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Cuauhtémoc", "title": "Licitaciones públicas nacionales números AC/LPN/DGA/DRMSG/015/2026 a AC/LPN/DGA/DRMSG/016/2026.- Adquisición de bienes para la conservación y funcionamiento de equipos institucionales", "page": 14, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ed63808cc99a15cacc36b0cf2c11050.pdf#page=14"},
+    {"id": "9ed63808cc-005", "issue": 0, "order": 5, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Instituto Electoral de la Ciudad de México", "title": "Licitación pública nacional número IECM-LPN-03/26.- Adquisición de consumibles de impresoras y diversos bienes informáticos", "page": 16, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ed63808cc99a15cacc36b0cf2c11050.pdf#page=16"},
+    {"id": "9ed63808cc-006", "issue": 0, "order": 6, "section": null, "agency": null, "title": "Aviso", "page": 18, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/9ed63808cc99a15cacc36b0cf2c11050.pdf#page=18"}
+  ]
+}

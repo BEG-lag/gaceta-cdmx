@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "date": "2025-01-07",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1521", "catalog_number": "1521", "label": "GACETA OFICIAL", "kind": "ordinaria", "pages": 68, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/507c366e552316560aa88bfeec981a95.pdf"}
+  ],
+  "entries": [
+    {"id": "507c366e55-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Seguridad Ciudadana", "title": "Aviso por el cual se dan a conocer los Resultados del Proceso de Promoción 2024 de la Policía Auxiliar", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/507c366e552316560aa88bfeec981a95.pdf#page=2"},
+    {"id": "507c366e55-002", "issue": 0, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía en Gustavo A. Madero", "title": "Aviso mediante el cual se dan a conocer los Lineamientos de Operación del “Sistema Institucional de Planeación y Evaluación”, periodo 2025 - 2027", "page": 47, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/507c366e552316560aa88bfeec981a95.pdf#page=47"},
+    {"id": "507c366e55-003", "issue": 0, "order": 3, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": null, "title": "Alcaldía en Gustavo A. Madero.- Nota aclaratoria a la Convocatoria de las licitaciones públicas nacionales números AGAM/DGA/DRMAS/LPN/001/2024, AGAM/DGA/DRMAS/LPN/002/2024 y AGAM/DGA/DRMAS/LPN/003/2024, publicada el 26 de diciembre de 2024 en la Gaceta Oficial de la Ciudad de México, número 1514", "page": 65, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/507c366e552316560aa88bfeec981a95.pdf#page=65"},
+    {"id": "507c366e55-004", "issue": 0, "order": 4, "section": null, "agency": null, "title": "Aviso", "page": 66, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/507c366e552316560aa88bfeec981a95.pdf#page=66"}
+  ]
+}

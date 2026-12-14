@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "date": "2026-02-10",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1796", "catalog_number": "1796", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 244, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8755bf476a456f26956db6e87e0aebd1.pdf"}
+  ],
+  "entries": [
+    {"id": "8755bf476a-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Gestión Integral del Agua de la Ciudad de México", "title": "Aviso por el que se da a conocer la lista de colonias catastrales con un 70% o más de tomas con servicio medido, así como su consumo promedio en el ejercicio fiscal 2025", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8755bf476a456f26956db6e87e0aebd1.pdf#page=4"},
+    {"id": "8755bf476a-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría del Medio Ambiente de la Ciudad de México", "title": "Aviso por el cual se da a conocer su Código de conducta", "page": 13, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8755bf476a456f26956db6e87e0aebd1.pdf#page=13"},
+    {"id": "8755bf476a-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría de Planeación, Ordenamiento Territorial y Coordinación Metropolitana de la Ciudad de México", "title": "Convenio Específico de Coordinación para la ejecución del Programa de Mejoramiento Urbano para el ejercicio fiscal 2025, vertiente de planeación urbana, metropolitana y ordenamiento territorial, que celebran por una parte la Secretaría de Desarrollo Agrario, Territorial y Urbano, y por la otra parte la Secretaría de Planeación, Ordenamiento Territorial y Coordinación Metropolitana de la Ciudad de México", "page": 25, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8755bf476a456f26956db6e87e0aebd1.pdf#page=25"},
+    {"id": "8755bf476a-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Secretaría de Planeación, Ordenamiento Territorial y Coordinación Metropolitana de la Ciudad de México", "title": "Convenio Marco de Coordinación, para impulsar el ordenamiento territorial y la planeación urbana de la Zona Metropolitana del Valle de México, que celebran, por una parte, el Ejecutivo Federal y por la otra parte la Secretaría de Planeación, Ordenamiento Territorial y Coordinación Metropolitana de la Ciudad de México", "page": 42, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8755bf476a456f26956db6e87e0aebd1.pdf#page=42"},
+    {"id": "8755bf476a-005", "issue": 0, "order": 5, "section": "ALCALDÍAS", "agency": "Alcaldía Iztacalco", "title": "Aviso por el cual se dan a conocer las Reglas de operación del programa social denominado “Manita de gato por Iztacalco 2026”, para el ejercicio fiscal 2026", "page": 52, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8755bf476a456f26956db6e87e0aebd1.pdf#page=52"}
+  ]
+}

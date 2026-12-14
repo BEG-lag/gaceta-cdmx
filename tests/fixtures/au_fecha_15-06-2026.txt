@@ -1,0 +1,22 @@
+{"rs":[["outer",[{$u:'xKaWi1'},[
+['zul.grid.Grid','xKaWi1',{id:'grid',$$0onDataLoading:true,$$0onSwipe:true,$$0onTopPad:true,$$0onInnerWidth:true,$$0onAfterSize:true,$$0onRender:true,$$0onScrollPos:true,$$0onPageSize:true,height:'400px',autopaging:true,_nativebar:true,model:true,_topPad:0,emptyMessage:null,_totalSize:2,_offset:0,paginal:{$u:'xKaWj1'}},[
+['zul.mesh.Paging','xKaWj1',{$onPaging:true,$$0onAfterSize:true,$$0onSwipe:true,totalSize:2,pageSize:9,detailed:true,autohide:true},[]],
+['zul.grid.Columns','xKaWk1',{$$0onAfterSize:true,$$0onSwipe:true},[
+['zul.grid.Column','xKaWl1',{visible:false,$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'CLAVE'},[]],
+['zul.grid.Column','xKaWm1',{$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'PUBLICACIÓN',align:'center'},[]],
+['zul.grid.Column','xKaWn1',{$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'NÚMERO',align:'center'},[]],
+['zul.grid.Column','xKaWo1',{$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'ÍNDICE',align:'center'},[]],
+['zul.grid.Column','xKaWp1',{$$0onSort:true,$onSort:true,$$0onGroup:true,$$0onSwipe:true,$$0onUngroup:true,$$0onAfterSize:true,label:'PDF',align:'center'},[]]]],
+['zul.grid.Rows','xKaWr1',{$$0onAfterSize:true,$$0onSwipe:true,_offset:0,visibleItemCount:2},[
+['zul.grid.Row','xKaWt1',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:0},[
+['zul.wgt.Label','xKaW12',{$$0onAfterSize:true,$$0onSwipe:true,value:'Gaceta oficial'},[]],
+['zul.wgt.Label','xKaW22',{$$0onAfterSize:true,$$0onSwipe:true,value:'2026-06-15'},[]],
+['zul.wgt.Label','xKaW32',{$$0onAfterSize:true,$$0onSwipe:true,value:'1880 '},[]],
+['zul.wgt.Button','xKaW42',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','xKaW52',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]],
+['zul.grid.Row','xKaWx1',{$$0onAfterSize:true,$$0onSwipe:true,_loaded:true,_index:1},[
+['zul.wgt.Label','xKaW62',{$$0onAfterSize:true,$$0onSwipe:true,value:'GACETA  TOMO I 1880'},[]],
+['zul.wgt.Label','xKaW72',{$$0onAfterSize:true,$$0onSwipe:true,value:'2026-06-15'},[]],
+['zul.wgt.Label','xKaW82',{$$0onAfterSize:true,$$0onSwipe:true,value:'1880 '},[]],
+['zul.wgt.Button','xKaW92',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/view-details-16.png'},[]],
+['zul.wgt.Button','xKaWa2',{$onClick:true,$$0onSwipe:true,$$0onFocus:true,$$0onBlur:true,$$0onAfterSize:true,image:'/BusquedaGaceta/images/pdf-16.png'},[]]]]]]],'paging']]]]],"rid":1}

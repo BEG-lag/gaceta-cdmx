@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "date": "2026-02-12",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 4,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1798", "catalog_number": "1798", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 92, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/929db829cecacc392441cc119588dd18.pdf"},
+    {"number": "1798", "catalog_number": "1798", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/a1128cd2d76af2834ccf4ed1daa33261.pdf"},
+    {"number": "1798", "catalog_number": "1798", "label": "Anexo II", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/93a3817ec0d830038986103d72862329.pdf"},
+    {"number": "1798", "catalog_number": "1798", "label": "Anexo III", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/fb09ab61c52ae145574e5d35121ec886.pdf"}
+  ],
+  "entries": [
+    {"id": "929db829ce-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Desarrollo Económico de la Ciudad de México", "title": "Aviso por el cual se da a conocer la actualización de la cuota y/o tarifa para los ingresos que recaude el centro generador denominado “Dirección General de Desarrollo y Sustentabilidad Energética” de la Secretaría, por concepto de “Venta de energía eléctrica” mediante el mecanismo de aplicación automática, en el ejercicio fiscal 2026", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/929db829cecacc392441cc119588dd18.pdf#page=4"},
+    {"id": "929db829ce-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México", "title": "Aviso por el cual se da a conocer el Calendario presupuestal autorizado para el ejercicio fiscal 2026, comunicado por la Secretaría de Administración y Finanzas del Gobierno de la Ciudad de México", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/929db829cecacc392441cc119588dd18.pdf#page=5"},
+    {"id": "929db829ce-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría de Movilidad de la Ciudad de México", "title": "Aviso por el que se dan a conocer sus Lineamientos de austeridad y ahorro, correspondiente al ejercicio fiscal 2026", "page": 7, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/929db829cecacc392441cc119588dd18.pdf#page=7"},
+    {"id": "929db829ce-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Secretaría de Seguridad Ciudadana de la Ciudad de México", "title": "Aviso por el cual se dan a conocer las tarifas para la prestación de servicios de protección y vigilancia, para el ejercicio fiscal 2026 de la Policía Bancaria e Industrial de la Ciudad de México", "page": 11, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/929db829cecacc392441cc119588dd18.pdf#page=11"},
+    {"id": "929db829ce-005", "issue": 0, "order": 5, "section": "PODER EJECUTIVO", "agency": "Secretaría de Turismo de la Ciudad de México", "title": "Aviso por el que se da a conocer el listado de conceptos, cuotas y tarifas autorizadas a la Secretaría, que aplicarán durante la vigencia de las Reglas de autorización, control y manejo de ingresos de aplicación automática", "page": 13, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/929db829cecacc392441cc119588dd18.pdf#page=13"}
+  ]
+}

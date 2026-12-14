@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "date": "2026-01-02",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1770", "catalog_number": "1770", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 52, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/3da4021b7a1da4b2380c91fb09caa7dd.pdf"}
+  ],
+  "entries": [
+    {"id": "3da4021b7a-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría del Medio Ambiente", "title": "Aviso por el que se da a conocer el programa de verificación vehicular obligatoria para el primer semestre del año 2026", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/3da4021b7a1da4b2380c91fb09caa7dd.pdf#page=2"},
+    {"id": "3da4021b7a-002", "issue": 0, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía Xochimilco", "title": "Nota Aclaratoria al Aviso por el cual se da a conocer la modificación del padrón de beneficiarios de la acción social denominada “Guardianxs, Construyendo Amor”, para el ejercicio 2025 a cargo de la Alcaldía Xochimilco, publicado el 5 de diciembre de 2025", "page": 48, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/3da4021b7a1da4b2380c91fb09caa7dd.pdf#page=48"},
+    {"id": "3da4021b7a-003", "issue": 0, "order": 3, "section": "EDICTOS", "agency": null, "title": "Declaración de ausencia.- Expediente número 2204/2024 (segunda publicación)", "page": 50, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/3da4021b7a1da4b2380c91fb09caa7dd.pdf#page=50"},
+    {"id": "3da4021b7a-004", "issue": 0, "order": 4, "section": null, "agency": null, "title": "Aviso", "page": 51, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/3da4021b7a1da4b2380c91fb09caa7dd.pdf#page=51"}
+  ]
+}

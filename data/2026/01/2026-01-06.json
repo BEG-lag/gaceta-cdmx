@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2026-01-06",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 6,
+  "issues": [
+    {"number": "1772", "catalog_number": "1772", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 60, "has_index": true, "entries": 6, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0120e9792da935e29eefc6f4813dedea.pdf"}
+  ],
+  "entries": [
+    {"id": "0120e9792d-001", "issue": 0, "order": 1, "section": "ALCALDÍAS", "agency": "Alcaldía Cuauhtémoc", "title": "Acuerdo por el que se suspenden y se declaran como días inhábiles y en consecuencia se suspenden los términos para la tramitación de las solicitudes de acceso a la información pública, solicitudes de acceso, rectificación, oposición y cancelación de datos personales, atención a recursos de revisión y demás actos y procedimientos administrativos competencia de su unidad de transparencia", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0120e9792da935e29eefc6f4813dedea.pdf#page=3"},
+    {"id": "0120e9792d-002", "issue": 0, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía Gustavo A. Madero", "title": "Aviso por el cual se dan a conocer los Lineamientos de operación de la acción social denominada “GAM latiendo con las tradiciones” ejercicio fiscal 2026”", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0120e9792da935e29eefc6f4813dedea.pdf#page=5"},
+    {"id": "0120e9792d-003", "issue": 0, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Tlalpan", "title": "Aviso por el cual se da a conocer la tabla en la que podrá ser consultado el Padrón de beneficiarios de la acción social denominada: “Entrega de apoyos a personas deportistas y entrenadores representativos de Tlalpan, que participaron en los juegos infantiles, juveniles y paralímpicos de la Ciudad de México 2024-2025”", "page": 13, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0120e9792da935e29eefc6f4813dedea.pdf#page=13"},
+    {"id": "0120e9792d-004", "issue": 0, "order": 4, "section": "ALCALDÍAS", "agency": "Alcaldía Tlalpan", "title": "Aviso por el cual se da a conocer la tabla en la que podrá ser consultado el Padrón de beneficiarios de la acción social denominada: “Estímulos a las personas representantes deportivas de Tlalpan en competencias nacionales CONADE”", "page": 45, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0120e9792da935e29eefc6f4813dedea.pdf#page=45"},
+    {"id": "0120e9792d-005", "issue": 0, "order": 5, "section": "ALCALDÍAS", "agency": "Alcaldía Xochimilco", "title": "Nota aclaratoria al aviso por el cual se da a conocer la modificación de los Lineamientos de operación de la acción social denominada \"Apoyo con aparatos ortopédicos para personas con discapacidad”, para el ejercicio 2025, publicado el 15 de octubre de 2025", "page": 50, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0120e9792da935e29eefc6f4813dedea.pdf#page=50"},
+    {"id": "0120e9792d-006", "issue": 0, "order": 6, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Álvaro Obregón", "title": "Aviso de fallo de Licitaciones del ejercicio 2025", "page": 52, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0120e9792da935e29eefc6f4813dedea.pdf#page=52"}
+  ]
+}

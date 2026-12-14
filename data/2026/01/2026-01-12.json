@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2026-01-12",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 6,
+  "issues": [
+    {"number": "1776", "catalog_number": "1776", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 56, "has_index": true, "entries": 6, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0f8b8b202c336c5211fdf140b6809b00.pdf"}
+  ],
+  "entries": [
+    {"id": "0f8b8b202c-001", "issue": 0, "order": 1, "section": "ALCALDÍAS", "agency": "Alcaldía Tláhuac", "title": "Aviso mediante el cual se da a conocer el programa social denominado “Difusoras y difusores de la paz en Tláhuac 2026”", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0f8b8b202c336c5211fdf140b6809b00.pdf#page=3"},
+    {"id": "0f8b8b202c-002", "issue": 0, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía Tláhuac", "title": "Aviso por el cual se dan a conocer las Reglas de operación del programa social denominado “Escuelas para la vida, ejercicio fiscal 2026”", "page": 25, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0f8b8b202c336c5211fdf140b6809b00.pdf#page=25"},
+    {"id": "0f8b8b202c-003", "issue": 0, "order": 3, "section": "ORGANISMOS AUTÓNOMOS", "agency": "Fiscalía General de Justicia de la Ciudad de México", "title": "Acuerdo FGJCDMX/01/2026 por el que se reforma y adiciona el Reglamento del Servicio Profesional de Carrera de la Fiscalía General de Justicia de la Ciudad de México", "page": 46, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0f8b8b202c336c5211fdf140b6809b00.pdf#page=46"},
+    {"id": "0f8b8b202c-004", "issue": 0, "order": 4, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Secretaría de Gestión Integral del Agua de la Ciudad de México", "title": "Licitación pública nacional número SEGIAGUA-SPP-LP-001-2026.- Convocatoria 001.- Contratación de acciones para llevar a cabo la modernización de la planta de tratamiento de aguas residuales, Cerro de la estrella, incluyendo la construcción de un módulo de tratamiento terciario, Alcaldía Iztapalapa", "page": 48, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0f8b8b202c336c5211fdf140b6809b00.pdf#page=48"},
+    {"id": "0f8b8b202c-005", "issue": 0, "order": 5, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Secretaría del Medio Ambiente de la Ciudad de México", "title": "Licitación pública nacional número LPN-DGAF-002-2026.- Convocatoria 002.- Contratación del servicio de mantenimiento correctivo y preventivo al parque vehicular administrativo y operativo de la Secretaria", "page": 52, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0f8b8b202c336c5211fdf140b6809b00.pdf#page=52"},
+    {"id": "0f8b8b202c-006", "issue": 0, "order": 6, "section": null, "agency": null, "title": "Aviso", "page": 54, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0f8b8b202c336c5211fdf140b6809b00.pdf#page=54"}
+  ]
+}

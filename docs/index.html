@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>gaceta-cdmx · el índice de la Gaceta Oficial de la CDMX, archivado cada día</title>
+  <meta name="description" content="Dataset abierto y vivo del índice de la Gaceta Oficial de la Ciudad de México desde 2025, actualizado dos veces al día con GitHub Actions. Busca títulos, filtra por dependencia, sección y fecha, y abre el PDF oficial en su página.">
+  <meta name="theme-color" content="#0a0c10">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="gaceta-cdmx · la Gaceta Oficial de la CDMX, archivada cada día">
+  <meta property="og:description" content="Open, living dataset of the table of contents of Mexico City's official gazette. Search titles, filter by issuing body, section and date, open the official PDF at its page.">
+  <meta property="og:url" content="https://beg-lag.github.io/gaceta-cdmx/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="data/summary.json" as="fetch" crossorigin>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "Índice diario de la Gaceta Oficial de la Ciudad de México desde 2025",
+ "alternateName": "gaceta-cdmx",
+ "description": "Archivo abierto del índice de la Gaceta Oficial de la Ciudad de México desde el 1 de enero de 2025: un registro por día con cada ejemplar (número, PDF) y cada entrada de su índice (sección, dependencia, título y página), tomado del buscador de la Consejería Jurídica y de Servicios Legales y actualizado dos veces al día con GitHub Actions. Réplica no oficial; la versión oficial es la publicada en la Gaceta Oficial de la Ciudad de México.",
+ "url": "https://beg-lag.github.io/gaceta-cdmx/",
+ "sameAs": "https://github.com/BEG-lag/gaceta-cdmx",
+ "license": "https://www.consejeria.cdmx.gob.mx/terminos-y-condiciones",
+ "isAccessibleForFree": true,
+ "creator": {
+  "@type": "Person",
+  "name": "Benjamín Esponda García",
+  "url": "https://pivotek.mx/",
+  "sameAs": ["https://github.com/BEG-lag"]
+ },
+ "inLanguage": "es",
+ "temporalCoverage": "2025-01-01/..",
+ "spatialCoverage": {"@type": "Place", "name": "Ciudad de México"},
+ "keywords": ["Ciudad de México", "Gaceta Oficial", "CDMX", "gobierno", "regulación", "datos abiertos"],
+ "distribution": [
+  {"@type": "DataDownload", "name": "Índice 2025 (JSON)", "encodingFormat": "application/json", "contentUrl": "https://beg-lag.github.io/gaceta-cdmx/data/index-2025.json"},
+  {"@type": "DataDownload", "name": "Índice 2026 (JSON)", "encodingFormat": "application/json", "contentUrl": "https://beg-lag.github.io/gaceta-cdmx/data/index-2026.json"},
+  {"@type": "DataDownload", "name": "Resumen estadístico (JSON)", "encodingFormat": "application/json", "contentUrl": "https://beg-lag.github.io/gaceta-cdmx/data/summary.json"},
+  {"@type": "DataDownload", "name": "Archivo completo, un JSON por día (ZIP)", "encodingFormat": "application/zip", "contentUrl": "https://github.com/BEG-lag/gaceta-cdmx/archive/refs/heads/main.zip"}
+ ]
+}
+</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><i aria-hidden="true"></i><b>gaceta<span>-cdmx</span></b></a>
+      <a class="pvk" href="https://pivotek.mx" title="PIVOTEK"><img class="pvk-logo" src="assets/pivotek-logotipo-naranja.svg" alt="PIVOTEK" width="90" height="34"><img class="pvk-iso" src="assets/pivotek-isotipo-naranja.svg" alt="PIVOTEK" width="21" height="24"></a>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#buscar" data-i18n="nav.search">Buscar</a>
+        <a href="#estadisticas" data-i18n="nav.stats">Estadísticas</a>
+        <a href="#datos" data-i18n="nav.data">Datos</a>
+        <a href="https://github.com/BEG-lag/gaceta-cdmx">GitHub</a>
+      </nav>
+      <button class="lang" type="button" id="lang" aria-label="Change language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <span class="kicker"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.kicker">Dataset abierto · actualizado dos veces al día</span></span>
+      <h1 data-i18n-html="hero.title">La Gaceta Oficial de la Ciudad de México, <em>archivada cada día.</em></h1>
+      <p class="lede" data-i18n-html="hero.lede">Cada documento listado en el índice de la <strong>Gaceta Oficial de la Ciudad de México</strong> desde enero de 2025: número, fecha, dependencia, título y liga a la página exacta del PDF oficial. Un robot de GitHub Actions consulta el buscador de la Consejería Jurídica dos veces al día y guarda lo nuevo en este repositorio.</p>
+      <div class="tiles" aria-live="polite">
+        <div class="tile"><b id="t-entries">·</b><span data-i18n="tile.entries">documentos indexados</span></div>
+        <div class="tile"><b id="t-days">·</b><span data-i18n="tile.days">días con Gaceta</span></div>
+        <div class="tile"><b id="t-issuers">·</b><span data-i18n="tile.issuers">dependencias y órganos</span></div>
+        <div class="tile live"><b id="t-last">·</b><span data-i18n="tile.last">última Gaceta archivada</span></div>
+      </div>
+    </div>
+
+    <section id="buscar">
+      <div class="wrap">
+        <h2 data-i18n="search.heading">Buscar en el índice</h2>
+        <form class="panel" id="search-form" role="search" autocomplete="off">
+          <div class="search-row">
+            <label class="sr-only" for="q" data-i18n="search.label">Palabras clave</label>
+            <input id="q" name="q" type="search" data-i18n-placeholder="search.placeholder" placeholder="arrendamiento, &quot;uso de suelo&quot;, notario | notaría…" enterkeyhint="search">
+          </div>
+          <div class="filters">
+            <label class="agency"><span data-i18n="filter.agency">Dependencia</span>
+              <select id="agency" name="agency"><option value="" data-i18n="filter.all">Todas</option></select>
+            </label>
+            <label><span data-i18n="filter.section">Sección</span>
+              <select id="section" name="section"><option value="" data-i18n="filter.all">Todas</option></select>
+            </label>
+            <label><span data-i18n="filter.from">Desde</span><input id="from" name="from" type="date"></label>
+            <label><span data-i18n="filter.to">Hasta</span><input id="to" name="to" type="date"></label>
+            <button class="btn ghost reset" type="reset" data-i18n="filter.reset">Limpiar</button>
+          </div>
+          <p class="hint" data-i18n-html="search.hint">Sin acentos ni mayúsculas: <code>alcaldia</code> encuentra <code>Alcaldía</code>. Las palabras son prefijos (<code>notar</code>), usa <code>"comillas"</code> para frases y <code>|</code> para alternativas.</p>
+        </form>
+        <div class="status"><span id="count" aria-live="polite" class="loading" data-i18n="status.loading">Cargando el índice…</span><span id="share"></span></div>
+        <ol class="results" id="results"></ol>
+        <div class="more"><button class="btn ghost" id="more" type="button" hidden data-i18n="results.more">Ver más</button></div>
+      </div>
+    </section>
+
+    <section id="estadisticas">
+      <div class="wrap">
+        <h2 data-i18n="stats.heading">Estadísticas</h2>
+        <div class="charts">
+          <div class="chart-card">
+            <h3 data-i18n="stats.month">Documentos por mes</h3>
+            <p data-i18n="stats.monthNote">Entradas del índice de cada Gaceta. Haz clic en un mes para buscarlo.</p>
+            <div class="bars" id="by-month" role="img" aria-label="Documentos por mes"></div>
+          </div>
+          <div class="chart-card">
+            <h3 data-i18n="stats.top">Dependencias y órganos con más publicaciones</h3>
+            <p data-i18n="stats.topNote">Haz clic para filtrar la búsqueda.</p>
+            <ol class="top-list" id="top-agencies"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="datos">
+      <div class="wrap">
+        <h2 data-i18n="data.heading">Usa los datos</h2>
+        <div class="data-grid">
+          <div class="chart-card">
+            <h3 data-i18n="data.day">Un archivo por día</h3>
+            <p data-i18n="data.dayNote">JSON normalizado con cada ejemplar (número, PDF) y cada entrada de su índice.</p>
+            <pre>curl -s https://raw.githubusercontent.com/BEG-lag/gaceta-cdmx/main/data/2026/12/2026-12-08.json</pre>
+          </div>
+          <div class="chart-card">
+            <h3 data-i18n="data.schema">Esquema documentado</h3>
+            <p data-i18n-html="data.schemaNote">Cada archivo cumple el <a href="https://github.com/BEG-lag/gaceta-cdmx/blob/main/schema/day.schema.json">JSON Schema</a> y se valida en cada actualización.</p>
+            <pre>schema/day.schema.json
+data/YYYY/MM/YYYY-MM-DD.json
+data/meta.json</pre>
+          </div>
+          <div class="chart-card">
+            <h3 data-i18n="data.terms">Fuente y licencia</h3>
+            <p data-i18n-html="data.termsNote">Revisamos <a href="https://github.com/BEG-lag/gaceta-cdmx/blob/main/docs/terminos.md">términos de uso y robots.txt</a> de la fuente. Los datos se redistribuyen bajo la Licencia de Gobierno Abierto CDMX, con atribución.</p>
+            <pre>docs/terminos.md
+DATA-LICENSE.md</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <p class="disclaimer" data-i18n="footer.disclaimer">No oficial y no constituye opinión legal: la versión oficial es la publicada en la Gaceta Oficial de la Ciudad de México.</p>
+        <p data-i18n-html="footer.source">Datos de la Gaceta Oficial de la Ciudad de México, publicada por la Consejería Jurídica y de Servicios Legales del Gobierno de la Ciudad de México (<a href="https://www.consejeria.cdmx.gob.mx/terminos-y-condiciones">Licencia de Gobierno Abierto CDMX</a>). Proyecto independiente, sin afiliación con el Gobierno de la Ciudad de México. <a href="https://github.com/BEG-lag/gaceta-cdmx">Código y datos en GitHub</a>.</p>
+      </div>
+      <div>
+        <p class="sig">Benjamín Esponda García</p>
+        <p><a href="https://pivotek.mx">pivotek.mx</a> · <a href="https://github.com/BEG-lag/portafolio-ia" data-i18n="footer.portfolio">portafolio</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

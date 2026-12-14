@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "date": "2026-02-03",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1791", "catalog_number": "1791", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 216, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/eb763116701a140bcc45c75f0bcc7565.pdf"}
+  ],
+  "entries": [
+    {"id": "eb76311670-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Desarrollo Económico de la Ciudad de México", "title": "Aviso por el que se da a conocer el Dictamen general de disminución u omisión del porcentaje en el grado de integración o contenido nacional para el ejercicio 2026", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/eb763116701a140bcc45c75f0bcc7565.pdf#page=5"},
+    {"id": "eb76311670-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Desarrollo Económico de la Ciudad de México", "title": "Aviso por el que se da conocer el Listado de los bienes y servicios con grado de integración o contenido nacional mayor al 0 % que no requieren autorización por parte de la Secretaría, para su adquisición o arrendamiento para el ejercicio 2026", "page": 9, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/eb763116701a140bcc45c75f0bcc7565.pdf#page=9"},
+    {"id": "eb76311670-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaria de Gestión Integral del Agua de la Ciudad de México", "title": "Aviso por el cual se da a conocer el programa anual de obra pública 2026", "page": 12, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/eb763116701a140bcc45c75f0bcc7565.pdf#page=12"},
+    {"id": "eb76311670-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Secretario de Obras y Servicios de la Ciudad de México", "title": "Aviso por el cual se dan a conocer los Lineamientos de Austeridad y Ahorro de la Secretaría de Obras y Servicios de la Ciudad de México, correspondientes al ejercicio fiscal 2026", "page": 13, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/eb763116701a140bcc45c75f0bcc7565.pdf#page=13"}
+  ]
+}

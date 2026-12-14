@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "date": "2025-02-10",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1544", "catalog_number": "1544", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 52, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2de7a771db436a154eeb1f76c59b86d6.pdf"}
+  ],
+  "entries": [
+    {"id": "2de7a771db-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Gobierno de la Ciudad de México", "title": "Aviso por el que se dan a conocer los Lineamientos de operación de la acción social denominada “Sí al desarme, sí a la paz”, para el ejercicio fiscal 2025", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2de7a771db436a154eeb1f76c59b86d6.pdf#page=3"},
+    {"id": "2de7a771db-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Turismo de la Ciudad de México", "title": "Aviso por el que se da a conocer el listado de conceptos, cuotas y tarifas autorizadas, que aplicarán durante la vigencia de las Reglas de Autorización, Control y Manejo de Ingresos de Aplicación Automática", "page": 18, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2de7a771db436a154eeb1f76c59b86d6.pdf#page=18"},
+    {"id": "2de7a771db-003", "issue": 0, "order": 3, "section": "ÓRGANOS DESCONCENTRADOS", "agency": "Agencia de Protección Sanitaria del Gobierno de la Ciudad de México", "title": "Aviso por el que se dan a conocer los días inhábiles de su Unidad de Transparencia", "page": 19, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2de7a771db436a154eeb1f76c59b86d6.pdf#page=19"},
+    {"id": "2de7a771db-004", "issue": 0, "order": 4, "section": "ÓRGANOS DESCONCENTRADOS", "agency": "Centro de Comando, Control, Cómputo, Comunicaciones y Contacto Ciudadano de la Ciudad de México", "title": "Aviso por el cual se dan a conocer sus Lineamientos de austeridad y ahorro, correspondientes al ejercicio fiscal 2025", "page": 21, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2de7a771db436a154eeb1f76c59b86d6.pdf#page=21"}
+  ]
+}

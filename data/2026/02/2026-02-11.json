@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "date": "2026-02-11",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1797", "catalog_number": "1797", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 156, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2bee9c08d942f46d0992e2c4d535329a.pdf"}
+  ],
+  "entries": [
+    {"id": "2bee9c08d9-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Cultura de la Ciudad de México", "title": "Aviso por el que se dan a conocer los Lineamientos de la Secretaría, en materia de recaudación, control y ejercicio de los ingresos de aplicación automática para el ejercicio fiscal 2026", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2bee9c08d942f46d0992e2c4d535329a.pdf#page=3"},
+    {"id": "2bee9c08d9-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Gestión Integral del Agua de la Ciudad de México", "title": "Nota aclaratoria al Aviso por el que se da a conocer el Programa Anual de Obra Pública 2026, publicado el 3 de febrero de 2026, en la Gaceta Oficial de la Ciudad de México, número 1791", "page": 20, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2bee9c08d942f46d0992e2c4d535329a.pdf#page=20"},
+    {"id": "2bee9c08d9-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Consejería Jurídica y de Servicios Legales de la Ciudad de México", "title": "Aviso por el cual se dan a conocer las cuotas de ingresos de aplicación automática que deberán aplicar los Centros Generadores de la Consejería, durante el ejercicio fiscal 2026", "page": 21, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2bee9c08d942f46d0992e2c4d535329a.pdf#page=21"},
+    {"id": "2bee9c08d9-004", "issue": 0, "order": 4, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Instituto de Capacitación para el Trabajo de la Ciudad de México", "title": "Aviso por el cual se suspenden labores para efectos de la recepción y resolución de solicitudes de acceso a la información, rectificación, oposición y cancelación de datos personales, así como para la interposición, computo de plazos y la resolución de los asuntos competencia de la Unidad de Transparencia del Instituto", "page": 24, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2bee9c08d942f46d0992e2c4d535329a.pdf#page=24"}
+  ]
+}

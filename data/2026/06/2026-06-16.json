@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "date": "2026-06-16",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1881", "catalog_number": "1881", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 20, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c4bc66dc48336becf79cc7b055673ece.pdf"},
+    {"number": "1881", "catalog_number": "1881", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/5d075841dccbf22db2d529de71a22211.pdf"}
+  ],
+  "entries": [
+    {"id": "c4bc66dc48-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Seguridad Ciudadana de la Ciudad de México", "title": "Aviso por el cual se da a conocer la Convocatoria para el proceso de promoción de ascensos y regularización de plazas habilitadas 2026, al grado inmediato superior de la Policía Bancaria e Industrial de la Secretaría", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c4bc66dc48336becf79cc7b055673ece.pdf#page=3"},
+    {"id": "c4bc66dc48-002", "issue": 0, "order": 2, "section": "FIDEICOMISOS", "agency": "Fideicomiso Centro Histórico de la Ciudad de México", "title": "Aviso por el que se da a conocer el enlace electrónico donde podrá ser consultada la actualización de las Reglas de operación del Fideicomiso", "page": 11, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c4bc66dc48336becf79cc7b055673ece.pdf#page=11"},
+    {"id": "c4bc66dc48-003", "issue": 0, "order": 3, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Centro de Conciliación Laboral de la Ciudad de México", "title": "Acuerdo por el que se modifican los Lineamientos y criterios de selección de las personas conciliadoras del Centro de Conciliación Laboral de la Ciudad de México", "page": 12, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c4bc66dc48336becf79cc7b055673ece.pdf#page=12"},
+    {"id": "c4bc66dc48-004", "issue": 0, "order": 4, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Sistema para el Desarrollo Integral de la Familia de la Ciudad de México", "title": "Aviso por el que se da a conocer la modificación del Lineamiento interno 2026 para el plan piloto “En la escuela, sazón para el Bienestar”", "page": 18, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/c4bc66dc48336becf79cc7b055673ece.pdf#page=18"}
+  ]
+}

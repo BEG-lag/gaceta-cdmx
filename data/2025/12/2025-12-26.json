@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "date": "2025-12-26",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1766", "catalog_number": "1766", "label": "Gaceta oficial", "kind": "ordinaria", "pages": 64, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2faf92427d7229d9c81f9de696839565.pdf"},
+    {"number": "1766", "catalog_number": "1766", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/a9c1f23248e3db8c4bf8b060623e0076.pdf"}
+  ],
+  "entries": [
+    {"id": "2faf92427d-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Gestión Integral del Agua de la Ciudad de México", "title": "Acuerdo por el que se modifica el Sistema de Datos Personales denominado “Atención y gestión de la demanda ciudadana” para quedar como “Atención y gestión de la demanda ciudadana de la Secretaría de Gestión Integral del Agua de la Ciudad de México”", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2faf92427d7229d9c81f9de696839565.pdf#page=5"},
+    {"id": "2faf92427d-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría del Medio Ambiente de la Ciudad de México", "title": "Nota aclaratoria al aviso por el cual se da a conocer las claves, conceptos, unidades de medida y cuotas que se aplicarán durante la vigencia de las “Reglas para la autorización, control y manejo de ingresos de aplicación automática” en el Centro Generador, Dirección General de Zoológicos y Conservación de la Fauna Silvestre, “Dirección del Zoológico de Chapultepec”, de la Secretaría del Medio Ambiente, publicado en la Gaceta Oficial de la Ciudad de México, el 21 de agosto de 2025", "page": 12, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2faf92427d7229d9c81f9de696839565.pdf#page=12"},
+    {"id": "2faf92427d-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría del Medio Ambiente de la Ciudad de México", "title": "Nota aclaratoria al aviso por el cual se da a conocer las claves, conceptos, unidades de medida y cuotas que se aplicarán durante la vigencia de las “Reglas para la autorización, control y manejo de ingresos de aplicación automática” en el Centro Generador, Dirección General de Zoológicos y Conservación de la Fauna Silvestre, “Dirección del Zoológico de los Coyotes”, de la Secretaría del Medio Ambiente, publicado en la Gaceta Oficial de la Ciudad de México, el 21 de agosto de 2025", "page": 14, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2faf92427d7229d9c81f9de696839565.pdf#page=14"},
+    {"id": "2faf92427d-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Secretaría de Turismo de la Ciudad de México", "title": "Aviso por el que se dan a conocer los “Lineamientos en materia de servicio social y prácticas", "page": 16, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2faf92427d7229d9c81f9de696839565.pdf#page=16"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "date": "2026-09-18",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1949", "catalog_number": "1949", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 8, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/462d27230ab21d6c98a861fc2d15d457.pdf"}
+  ],
+  "entries": [
+    {"id": "462d27230a-001", "issue": 0, "order": 1, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Organismo Regulador de Transporte de la Ciudad de México", "title": "Licitación pública nacional No. ORT-LPN-004-2026.- Convocatoria 004.- Contratación del mantenimiento de software y soporte técnico para sistema de pagos en los centros de transferencia modal (SIPAC)", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/462d27230ab21d6c98a861fc2d15d457.pdf#page=2"},
+    {"id": "462d27230a-002", "issue": 0, "order": 2, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Cuauhtémoc", "title": "Licitación pública nacional No. AC/LPN/DGA/DRMSG/028/2026.- Contratación del arrendamiento de vehículos destinados a servicios públicos y la operación de programas públicos", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/462d27230ab21d6c98a861fc2d15d457.pdf#page=4"},
+    {"id": "462d27230a-003", "issue": 0, "order": 3, "section": "EDICTOS", "agency": null, "title": "Juicio sucesorio intestamentario.- Expediente número 029/2025/IV (segunda publicación)", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/462d27230ab21d6c98a861fc2d15d457.pdf#page=6"},
+    {"id": "462d27230a-004", "issue": 0, "order": 4, "section": null, "agency": null, "title": "Aviso", "page": 7, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/462d27230ab21d6c98a861fc2d15d457.pdf#page=7"}
+  ]
+}

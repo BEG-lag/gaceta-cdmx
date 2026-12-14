@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2025-01-13",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 6,
+  "issues": [
+    {"number": "1525", "catalog_number": "1525", "label": "GACETA", "kind": "ordinaria", "pages": 76, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/5cf08517040db8658632f3899a439c11.pdf"},
+    {"number": "1525 Bis", "catalog_number": "1525", "label": "GACETA BIS", "kind": "bis", "pages": 12, "has_index": true, "entries": 2, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0b46b30eac0809c1712600a4ba248882.pdf"}
+  ],
+  "entries": [
+    {"id": "5cf0851704-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Trabajo y Fomento al Empleo", "title": "Aviso por el que se dan a conocer las Reglas de Operación del programa social denominado \"Seguro de desempleo\" y subprograma “Seguro de desempleo del bienestar”, 2025", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/5cf08517040db8658632f3899a439c11.pdf#page=3"},
+    {"id": "5cf0851704-002", "issue": 0, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía en Coyoacán", "title": "Aviso por el cual se dan a conocer los Lineamientos para realizar una aplicación adecuada de los recursos de los gastos de poca cuantía que se otorguen a las diferentes áreas administrativas del gasto s d", "page": 68, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/5cf08517040db8658632f3899a439c11.pdf#page=68"},
+    {"id": "5cf0851704-003", "issue": 0, "order": 3, "section": "SECCIÓN DE AVISOS", "agency": null, "title": "Centro de apoyo al México emprendedor, A.C", "page": 73, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/5cf08517040db8658632f3899a439c11.pdf#page=73"},
+    {"id": "5cf0851704-004", "issue": 0, "order": 4, "section": null, "agency": null, "title": "Aviso", "page": 75, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/5cf08517040db8658632f3899a439c11.pdf#page=75"},
+    {"id": "0b46b30eac-001", "issue": 1, "order": 1, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno", "title": "Decreto por el que se expropia el inmueble identificado registralmente como séptima calle de Zarco, número 119, manzana quincuagésima, lote 14, colonia Guerrero, Cuauhtémoc, Distrito Federal, observaciones: cuartel quinto de la tercera región catastral actualmente calle Francisco Zarco número 119 (antes calle Zarco), colonia Guerrero, Alcaldía Cuauhtémoc, Ciudad de México (primer publicación)", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0b46b30eac0809c1712600a4ba248882.pdf#page=2"},
+    {"id": "0b46b30eac-002", "issue": 1, "order": 2, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno", "title": "Decreto por el que se expropia el inmueble registralmente identificado como Ejido de Santa María Ticomán (II) colonia Santa María Ticomán (La Pastora) Delegación Gustavo A. Madero, D.F., con una superficie de 413.64 metros cuadrados, identificado por la Secretaría de Desarrollo Urbano y Vivienda como calle Constitución de 1857 s/n, colonia La Purísima Ticomán, Alcaldía Gustavo A. Madero, Ciudad de México (primer publicación)", "page": 7, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0b46b30eac0809c1712600a4ba248882.pdf#page=7"}
+  ]
+}

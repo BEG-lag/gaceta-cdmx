@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2025-05-20",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1610", "catalog_number": "1610", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 32, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/94d1eb352a4f1dc1d0c14de5946b2b37.pdf"},
+    {"number": "1610", "catalog_number": "1610", "label": "Anexo 1", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/422c9753ea7f6d57bf097e17195aa497.pdf"}
+  ],
+  "entries": [
+    {"id": "94d1eb352a-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Seguridad Ciudadana de la Ciudad de México", "title": "Aviso por el que se da a conocer el Manual específico de operación del Comité Técnico del Centro Femenil de Reinserción Social Santa Martha Acatitla, con número de registro MEO-ESPECIAL-SSC-24-7DD6D5C4", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/94d1eb352a4f1dc1d0c14de5946b2b37.pdf#page=3"},
+    {"id": "94d1eb352a-002", "issue": 0, "order": 2, "section": "FIDEICOMISOS", "agency": "Fideicomiso Museo del Estanquillo de la Ciudad de México", "title": "Acuerdo por el que se modifica el “Sistema de Datos Personales del Fideicomiso Museo del Estanquillo”", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/94d1eb352a4f1dc1d0c14de5946b2b37.pdf#page=4"},
+    {"id": "94d1eb352a-003", "issue": 0, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Iztacalco", "title": "Nota aclaratoria al Aviso por el cual se dan a conocer las Reglas de operación del programa de desarrollo social denominado “Salud para el pueblo” para el ejercicio fiscal 2025, publicadas en la Gaceta Oficial de la Ciudad de México, el 08 de enero de 2025", "page": 10, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/94d1eb352a4f1dc1d0c14de5946b2b37.pdf#page=10"},
+    {"id": "94d1eb352a-004", "issue": 0, "order": 4, "section": "ALCALDÍAS", "agency": "Alcaldía Tlalpan", "title": "Nota aclaratoria al Aviso mediante el cual se dan a conocer las Reglas de operación del programa social denominado “Tlalpan tu hogar seguro”, publicado el día 21 de marzo de 2025, en la Gaceta Oficial de la Ciudad de México, número 1572", "page": 25, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/94d1eb352a4f1dc1d0c14de5946b2b37.pdf#page=25"},
+    {"id": "94d1eb352a-005", "issue": 0, "order": 5, "section": "ALCALDÍAS", "agency": "Alcaldía Tlalpan", "title": "Nota aclaratoria al Aviso mediante el cual se dan a conocer los Lineamientos de operación de la acción social denominada “Tlalpan, tu casa te cobija”, publicado el día 10 de enero de 2025, en la Gaceta Oficial de la Ciudad de México, número 1524", "page": 30, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/94d1eb352a4f1dc1d0c14de5946b2b37.pdf#page=30"}
+  ]
+}

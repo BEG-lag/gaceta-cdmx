@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2026-07-24",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1910", "catalog_number": "1910", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 52, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/cd586d432243e3a197dbf6c37ce19fba.pdf"},
+    {"number": "1910", "catalog_number": "1910", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ba70565f3e1f644334660ab1f5f26ded.pdf"}
+  ],
+  "entries": [
+    {"id": "cd586d4322-001", "issue": 0, "order": 1, "section": "ÓRGANOS DESCONCENTRADOS", "agency": "Subsistema de Educación Comunitaria “Pilares” de la Ciudad de México", "title": "Aviso mediante el cual se dan a conocer las modificaciones a las Reglas de operación del programa social denominado “Beca pilares bienestar, 2026”, publicadas el 05 de enero de 2026, en la Gaceta Oficial de la Ciudad de México, Núm. 1771", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/cd586d432243e3a197dbf6c37ce19fba.pdf#page=2"},
+    {"id": "cd586d4322-002", "issue": 0, "order": 2, "section": "ALCALDÍAS", "agency": "Alcaldía Tlalpan", "title": "Aviso por el cual se dan a conocer diversas Evaluaciones internas de los programas sociales ejecutados durante el ejercicio 2025", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/cd586d432243e3a197dbf6c37ce19fba.pdf#page=4"},
+    {"id": "cd586d4322-003", "issue": 0, "order": 3, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Instituto Local de la Infraestructura Física Educativa de la Ciudad de México", "title": "Licitaciones públicas nacionales números LPN/ILIFECDMX/909028970/OP/001/2026 a LPN/ILIFECDMX/909028970/OP/126/2026.- Convocatoria múltiple número 001/2026.- Contratación en modalidad de obra pública para llevar a cabo el mantenimiento, reforzamiento, construcción, rehabilitación, estudios y/o equipamiento de espacios educativos en diversos planteles de educación básica", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/cd586d432243e3a197dbf6c37ce19fba.pdf#page=5"},
+    {"id": "cd586d4322-004", "issue": 0, "order": 4, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Servicios de Salud Pública de la Ciudad de México", "title": "Licitación pública nacional número EA-909007972-N9-26.- Convocatoria 05/26.- Enajenación de bienes", "page": 49, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/cd586d432243e3a197dbf6c37ce19fba.pdf#page=49"},
+    {"id": "cd586d4322-005", "issue": 0, "order": 5, "section": null, "agency": null, "title": "Aviso", "page": 51, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/cd586d432243e3a197dbf6c37ce19fba.pdf#page=51"}
+  ]
+}

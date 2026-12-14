@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-01-28",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 3,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1788", "catalog_number": "1788", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 276, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/6f1c8d4a9e50b92bd570ea33894080dd.pdf"},
+    {"number": "1788", "catalog_number": "1788", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/5a9877ed442b5566a4c48af0d46ce821.pdf"},
+    {"number": "1788", "catalog_number": "1788", "label": "Anexo II", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2ec6583f42a56a091f26b0b9b6813816.pdf"}
+  ],
+  "entries": [
+    {"id": "6f1c8d4a9e-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Administración y Finanzas de la Ciudad de México", "title": "Aviso por el que se dan a conocer las tasas de recargos vigentes durante el mes de febrero de 2026", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/6f1c8d4a9e50b92bd570ea33894080dd.pdf#page=5"},
+    {"id": "6f1c8d4a9e-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Movilidad de la Ciudad de México", "title": "Aviso por el que se dan a conocer los Lineamientos de operación de la acción social denominada “Segundo programa de sustitución de unidades con 10 o más años de antigüedad que prestan el servicio de transporte de pasajeros público colectivo concesionado clasificado como ruta para conformar el servicio de trolebús en eje 8 sur tramo Constitución de 1917 a Mixcoac”", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/6f1c8d4a9e50b92bd570ea33894080dd.pdf#page=6"},
+    {"id": "6f1c8d4a9e-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría de las Mujeres de la Ciudad de México", "title": "Lineamientos de racionalidad, austeridad, economía, gasto eficiente y disciplina presupuestal, para el ejercicio fiscal 2026, de la Secretaría", "page": 23, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/6f1c8d4a9e50b92bd570ea33894080dd.pdf#page=23"},
+    {"id": "6f1c8d4a9e-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Secretaría de Obras y Servicios de la Ciudad de México", "title": "Aviso por el cual se da a conocer el Programa Anual de Adquisiciones, Arrendamientos y Prestación de Servicios, año 2026", "page": 30, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/6f1c8d4a9e50b92bd570ea33894080dd.pdf#page=30"},
+    {"id": "6f1c8d4a9e-005", "issue": 0, "order": 5, "section": "PODER EJECUTIVO", "agency": "Secretaría de Turismo de la Ciudad de México", "title": "Aviso por el cual se dan a conocer sus Lineamientos de austeridad y ahorro, correspondientes al ejercicio fiscal 2026", "page": 32, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/6f1c8d4a9e50b92bd570ea33894080dd.pdf#page=32"}
+  ]
+}

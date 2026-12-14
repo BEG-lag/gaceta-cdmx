@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "date": "2026-07-29",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1913", "catalog_number": "1913", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 24, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/f48034048b9f227b8dc645002c61f590.pdf"}
+  ],
+  "entries": [
+    {"id": "f48034048b-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Administración y Finanzas de la Ciudad de México", "title": "Aviso por el que se dan a conocer las Tasas de recargos vigentes durante el mes de agosto de 2026", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/f48034048b9f227b8dc645002c61f590.pdf#page=2"},
+    {"id": "f48034048b-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Consejería Jurídica y de Servicios Legales de la Ciudad de México", "title": "Aviso por el que se da a conocer la disolución del Convenio de Extinción del Convenio de Suplencia celebrado entre los Licenciados Rafael Azuela Nieto, titular de la Notaría 18 y Alejandro Carvallo Carrillo, titular de la Notaría 111, ambas de la Ciudad de México", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/f48034048b9f227b8dc645002c61f590.pdf#page=3"},
+    {"id": "f48034048b-003", "issue": 0, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Miguel Hidalgo", "title": "Aviso por el que se da a conocer el “Protocolo para la prevención y atención de casos de hostigamiento sexual y acoso sexual en la Alcaldía”", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/f48034048b9f227b8dc645002c61f590.pdf#page=4"},
+    {"id": "f48034048b-004", "issue": 0, "order": 4, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Secretaría de Seguridad Ciudadana de la Ciudad de México", "title": "Licitación pública nacional No. 30001066-008-2026.- Convocatoria 06.- Adquisición de uniformes institucionales para el personal operativo de la Secretaría", "page": 20, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/f48034048b9f227b8dc645002c61f590.pdf#page=20"},
+    {"id": "f48034048b-005", "issue": 0, "order": 5, "section": null, "agency": null, "title": "Aviso", "page": 22, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/f48034048b9f227b8dc645002c61f590.pdf#page=22"}
+  ]
+}

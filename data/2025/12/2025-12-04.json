@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2025-12-04",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 1,
+  "total_entries": 7,
+  "issues": [
+    {"number": "1751", "catalog_number": "1751", "label": "Gaceta oficial", "kind": "ordinaria", "pages": 16, "has_index": true, "entries": 7, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/992d13bad9288a6f999aace0cb7be28c.pdf"}
+  ],
+  "entries": [
+    {"id": "992d13bad9-001", "issue": 0, "order": 1, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Servicios de Salud Pública de la Ciudad de México", "title": "Aviso por el que se habilitan días y horas inhábiles, con el fin de realizar los procedimientos administrativos inherentes a procesos de licitaciones, invitaciones restringidas, adjudicaciones directas, y sesiones del subcomité de adquisiciones, arrendamientos y prestación de servicios, correspondientes al mes de diciembre del ejercicio anual 2025", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/992d13bad9288a6f999aace0cb7be28c.pdf#page=4"},
+    {"id": "992d13bad9-002", "issue": 0, "order": 2, "section": "ORGANISMOS DESCENTRALIZADOS", "agency": "Sistema para el Desarrollo Integral de la Familia de la Ciudad de México", "title": "Aviso por el que se da a conocer la tercera modificación a las Reglas de operación 2025 del programa social denominado “Alimentos escolares 2025”", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/992d13bad9288a6f999aace0cb7be28c.pdf#page=6"},
+    {"id": "992d13bad9-003", "issue": 0, "order": 3, "section": "ALCALDÍAS", "agency": "Alcaldía Tlalpan", "title": "Acuerdo por el que se ordena la suspensión de actividades para el consumo y venta de bebidas alcohólicas en todas sus graduaciones en los establecimientos mercantiles, ubicados en el pueblo de Chimalcoyoc de la Alcaldía, durante los días y horarios que se indican", "page": 8, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/992d13bad9288a6f999aace0cb7be28c.pdf#page=8"},
+    {"id": "992d13bad9-004", "issue": 0, "order": 4, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Instituto de la Juventud de la Ciudad de México", "title": "Licitación pública nacional número INJUVE/LPN/01/2025.- Adquisición de bienes relacionados con el programa “Aldea juvenil, 2025”, del Instituto de la Juventud de la Ciudad de México", "page": 10, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/992d13bad9288a6f999aace0cb7be28c.pdf#page=10"},
+    {"id": "992d13bad9-005", "issue": 0, "order": 5, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Alcaldía Xochimilco", "title": "Aviso por el cual se da a conocer la identidad de los ganadores de Licitaciones públicas nacionales e invitaciones restringidas a cuando menos tres concursantes, correspondientes al mes de noviembre de 2025", "page": 11, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/992d13bad9288a6f999aace0cb7be28c.pdf#page=11"},
+    {"id": "992d13bad9-006", "issue": 0, "order": 6, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Poder Judicial de la Ciudad de México", "title": "Servicio de arrendamiento de equipo de cómputo para el Tribunal", "page": 12, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/992d13bad9288a6f999aace0cb7be28c.pdf#page=12"},
+    {"id": "992d13bad9-007", "issue": 0, "order": 7, "section": null, "agency": null, "title": "Aviso", "page": 14, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/992d13bad9288a6f999aace0cb7be28c.pdf#page=14"}
+  ]
+}

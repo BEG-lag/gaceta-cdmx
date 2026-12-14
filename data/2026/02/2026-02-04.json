@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "date": "2026-02-04",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 4,
+  "total_entries": 5,
+  "issues": [
+    {"number": "1792", "catalog_number": "1792", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 248, "has_index": true, "entries": 5, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/05e462f2a53105b6fa8cf310e96804ae.pdf"},
+    {"number": "1792", "catalog_number": "1792", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/0b5ce87a9fff32571cd1be92f1f984eb.pdf"},
+    {"number": "1792", "catalog_number": "1792", "label": "Anexo II", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ea85e9529977077604053d6da3b06e05.pdf"},
+    {"number": "1792", "catalog_number": "1792", "label": "Anexo III", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/fb2dbcca0315e6181e10bc2583f12a80.pdf"}
+  ],
+  "entries": [
+    {"id": "05e462f2a5-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Gobierno de la Ciudad de México", "title": "Aviso por el que se da a conocer la relación de personas beneficiarias de la acción social denominada “Sí al desarme, sí a la paz”, ejercicio fiscal 2025", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/05e462f2a53105b6fa8cf310e96804ae.pdf#page=4"},
+    {"id": "05e462f2a5-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de la Contraloría de la Ciudad de México", "title": "Aviso por el cual se da a conocer el Calendario presupuestal autorizado para el ejercicio fiscal 2026, comunicado por la Secretaría de Administración y Finanzas del Gobierno de la Ciudad de México", "page": 24, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/05e462f2a53105b6fa8cf310e96804ae.pdf#page=24"},
+    {"id": "05e462f2a5-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría de Cultura de la Ciudad de México", "title": "Aviso por el cual se dan a conocer las Reglas de operación del programa social denominado “Artistas de base comunitaria de la Ciudad de México, ABC 2026”", "page": 25, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/05e462f2a53105b6fa8cf310e96804ae.pdf#page=25"},
+    {"id": "05e462f2a5-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Secretaría de Cultura de la Ciudad de México", "title": "Aviso por el cual se dan a conocer las Reglas de operación del programa social denominado “Talleres de artes y oficios comunitarios 2026, TAOC 2026”", "page": 77, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/05e462f2a53105b6fa8cf310e96804ae.pdf#page=77"},
+    {"id": "05e462f2a5-005", "issue": 0, "order": 5, "section": "PODER EJECUTIVO", "agency": "Secretaría de Planeación, Ordenamiento Territorial y Coordinación Metropolitana de la Ciudad de México", "title": "Aviso por el que se da a conocer el Manual específico de operación del Comité Técnico Interno de Administración de Documentos, con número de registro MEO-COTECIAD-SPOTMET-25-5B8FF2A9", "page": 126, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/05e462f2a53105b6fa8cf310e96804ae.pdf#page=126"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "date": "2025-10-27",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 3,
+  "total_entries": 4,
+  "issues": [
+    {"number": "1724", "catalog_number": "1724", "label": "Gaceta oficial", "kind": "ordinaria", "pages": 100, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d915d8ae92273fee0fd83a22272d1c4c.pdf"},
+    {"number": "1724", "catalog_number": "1724", "label": "anexo 1", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/191e00757ff06c606bcf00de9e8806b2.pdf"},
+    {"number": "1724", "catalog_number": "1724", "label": "anexo 2", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ef601a310a08d3c202067bea97777804.pdf"}
+  ],
+  "entries": [
+    {"id": "d915d8ae92-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno de la Ciudad de México", "title": "Decreto por el que se reforma el artículo 4 de la Ley de Vivienda para la Ciudad de México", "page": 5, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d915d8ae92273fee0fd83a22272d1c4c.pdf#page=5"},
+    {"id": "d915d8ae92-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno de la Ciudad de México", "title": "Decreto por el que se reforma la denominación de la Ley de la Institución Descentralizada de Servicio Público \"Servicio de Transportes Eléctricos del Distrito Federal\", para quedar como Ley de la Institución Descentralizada de Servicio Público \"Servicio de Transportes Eléctricos de la Ciudad de México\", así como los artículos 1º; 2º primer párrafo e incisos a) y c); 3º, 4º; 5º párrafo primero, incisos a) y e) y párrafo segundo; 6º; 7º incisos j) y l); 10; 11; 12 y 14 de la Ley de la Institución Descentralizada de Servicio Público \"Servicio de Transportes Eléctricos del Distrito Federal\"", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d915d8ae92273fee0fd83a22272d1c4c.pdf#page=6"},
+    {"id": "d915d8ae92-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno de la Ciudad de México", "title": "Decreto por el que se adiciona la fracción I Bis al artículo 2 de la Ley de Educación de la Ciudad de México", "page": 9, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d915d8ae92273fee0fd83a22272d1c4c.pdf#page=9"},
+    {"id": "d915d8ae92-004", "issue": 0, "order": 4, "section": "PODER EJECUTIVO", "agency": "Secretaría del Medio Ambiente de la Ciudad de México", "title": "Aviso mediante el cual se establecen y definen los procedimientos, requisitos y criterios, así como los mecanismos para acceder a las reducciones otorgadas en las Reglas para el control y manejo de los ingresos que se recauden por concepto de aprovechamientos mediante el mecanismo de aplicación automática de recursos, en el Centro Generador perteneciente a la Dirección de Infraestructura Verde de la Dirección General del Sistema de Áreas Naturales Protegidas y Áreas de Valor Ambiental de la Secretaria", "page": 10, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/d915d8ae92273fee0fd83a22272d1c4c.pdf#page=10"}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
+  "total_issues": 2,
+  "total_entries": 6,
+  "issues": [
+    {"number": "2000", "catalog_number": "2000", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 24, "has_index": true, "entries": 6, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/66c19bb9bdd0924ec51b505c2b1bcec7.pdf"},
+    {"number": "2000", "catalog_number": "2000", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/42ff807f207bbaebad2c1b645de44cd5.pdf"}
+  ],
+  "entries": [
+    {"id": "66c19bb9bd-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Gobierno de la Ciudad de México", "title": "Declaratoria por la que se determina como causa de utilidad pública el mejoramiento de los centros de población a través de la ejecución de un programa de vivienda de interés social y popular en el predio identificado registralmente como casa ciento diez de Avenida República de Argentina y terreno en la Ciudad, inmueble situado en Distrito Federal, actualmente ubicado en calle República de Argentina número 110, colonia Centro, Alcaldía Cuauhtémoc, en esta Ciudad (segunda publicación)", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/66c19bb9bdd0924ec51b505c2b1bcec7.pdf#page=3"},
+    {"id": "66c19bb9bd-002", "issue": 0, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Obras y Servicios de la Ciudad de México", "title": "Acuerdo por el cual se habilitan días y horas inhábiles para realizar los procedimientos administrativos en materia de obra pública a cargo de la Dirección General de Servicios Urbanos y Sustentabilidad en la Secretaría de Obras y Servicios de la Ciudad de México", "page": 6, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/66c19bb9bdd0924ec51b505c2b1bcec7.pdf#page=6"},
+    {"id": "66c19bb9bd-003", "issue": 0, "order": 3, "section": "PODER EJECUTIVO", "agency": "Secretaría de Seguridad Ciudadana de la Ciudad de México", "title": "Aviso por el que se da a conocer el Acuerdo 62/2026 por el que se modifica el sistema de datos personales de la Secretaría de Seguridad Ciudadana de la Ciudad de México denominado, “Vinculación para la participación ciudadana”", "page": 8, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/66c19bb9bdd0924ec51b505c2b1bcec7.pdf#page=8"},
+    {"id": "66c19bb9bd-004", "issue": 0, "order": 4, "section": "ALCALDÍAS", "agency": "Alcaldía Magdalena Contreras", "title": "Aviso por el cual se da a conocer la Convocatoria de la acción social denominada “Cultura a través de lectura (libro contreras)” para el ejercicio fiscal 2026 a cargo de la Dirección General de Bienestar Social de la Alcaldía la Magdalena Contreras", "page": 9, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/66c19bb9bdd0924ec51b505c2b1bcec7.pdf#page=9"},
+    {"id": "66c19bb9bd-005", "issue": 0, "order": 5, "section": "ALCALDÍAS", "agency": "Alcaldía Magdalena Contreras", "title": "Aviso por el cual se da a conocer la Convocatoria de la acción social denominada “Navidad en comunidad” para el ejercicio fiscal 2026 a cargo de la Dirección General de Bienestar Social de la Alcaldía la Magdalena Contreras", "page": 15, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/66c19bb9bdd0924ec51b505c2b1bcec7.pdf#page=15"},
+    {"id": "66c19bb9bd-006", "issue": 0, "order": 6, "section": null, "agency": null, "title": "Aviso", "page": 22, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/66c19bb9bdd0924ec51b505c2b1bcec7.pdf#page=22"}
+  ]
+}

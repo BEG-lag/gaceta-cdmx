@@ -5,10 +5,10 @@
   "total_issues": 4,
   "total_entries": 24,
   "issues": [
-    {"number": "2009", "catalog_number": "2010", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 92, "has_index": true, "entries": 24, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8cff1cab433c1897f43986fa21f128e3.pdf"},
-    {"number": "2009", "catalog_number": "2010", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ec7cc06a86955245139a4a221e2dc494.pdf"},
-    {"number": "2009", "catalog_number": "2010", "label": "Anexo II", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/f47e12d78737527fa3389105dcd9fd9e.pdf"},
-    {"number": "2009", "catalog_number": "2010", "label": "Anexo III", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/45bdb40884ca39ce23472739031e93e8.pdf"}
+    {"number": "2009", "catalog_number": "2009", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 92, "has_index": true, "entries": 24, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8cff1cab433c1897f43986fa21f128e3.pdf"},
+    {"number": "2009", "catalog_number": "2009", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/ec7cc06a86955245139a4a221e2dc494.pdf"},
+    {"number": "2009", "catalog_number": "2009", "label": "Anexo II", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/f47e12d78737527fa3389105dcd9fd9e.pdf"},
+    {"number": "2009", "catalog_number": "2009", "label": "Anexo III", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/45bdb40884ca39ce23472739031e93e8.pdf"}
   ],
   "entries": [
     {"id": "8cff1cab43-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno de la Ciudad de México", "title": "Decreto por el que se expropia el inmueble identificado registralmente como “La Casa 268 de la calle de Alfredo Chavero de la colonia Tránsito en esta Ciudad, y terreno que ocupa, lote 20 de la manzana 5 Sur de los en que se dividieron las porciones de los lotes 1 y 3 de los terrenos comúnmente conocidos de Tlalpan y la Viga en el Antiguo Cuartel Segundo, hoy colonia del Tránsito en esta Ciudad”, actualmente ubicado en calle Alfredo Chavero número 268, colonia Tránsito, Alcaldía Cuauhtémoc, Ciudad de México, (primera publicación)", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/8cff1cab433c1897f43986fa21f128e3.pdf#page=4"},

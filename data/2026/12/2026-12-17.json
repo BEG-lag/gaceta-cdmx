@@ -2,10 +2,11 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
-  "total_issues": 1,
-  "total_entries": 14,
+  "total_issues": 2,
+  "total_entries": 18,
   "issues": [
-    {"number": "2012", "catalog_number": "2012", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 32, "has_index": true, "entries": 14, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf"}
+    {"number": "2012", "catalog_number": "2012", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 32, "has_index": true, "entries": 14, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf"},
+    {"number": "2012 Bis", "catalog_number": "2012", "label": "Gaceta Oficial Bis", "kind": "bis", "pages": 24, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/827afcfa75ebf29f14623be7e86a4a93.pdf"}
   ],
   "entries": [
     {"id": "b30f4bfbca-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México", "title": "Acuerdo mediante el cual se modifica el sistema de datos personales denominado “Acreditación de la educación media superior por examen único y proceso modular”", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf#page=3"},
@@ -21,6 +22,10 @@
     {"id": "b30f4bfbca-011", "issue": 0, "order": 11, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Servicio de Medios Públicos de la Ciudad de México", "title": "Licitación pública nacional No. LPN/SMPCDMX/DAF/01/2027.- Contrataciones para el SMPCDMX", "page": 26, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf#page=26"},
     {"id": "b30f4bfbca-012", "issue": 0, "order": 12, "section": "EDICTOS", "agency": null, "title": "Declaración de ausencia.- Expediente número 2444/2024 (segunda publicación)", "page": 28, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf#page=28"},
     {"id": "b30f4bfbca-013", "issue": 0, "order": 13, "section": "EDICTOS", "agency": null, "title": "Juicio de extinción de dominio.- Expediente número 18/2026- VI (primera publicación)", "page": 29, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf#page=29"},
-    {"id": "b30f4bfbca-014", "issue": 0, "order": 14, "section": null, "agency": null, "title": "Aviso", "page": 30, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf#page=30"}
+    {"id": "b30f4bfbca-014", "issue": 0, "order": 14, "section": null, "agency": null, "title": "Aviso", "page": 30, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf#page=30"},
+    {"id": "827afcfa75-001", "issue": 1, "order": 1, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno de la Ciudad de México", "title": "Decreto por el que se crea el Órgano Desconcentrado denominado Instituto de Transparencia, acceso a la información pública y protección de datos personales de la Ciudad de médico", "page": 2, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/827afcfa75ebf29f14623be7e86a4a93.pdf#page=2"},
+    {"id": "827afcfa75-002", "issue": 1, "order": 2, "section": "PODER EJECUTIVO", "agency": "Secretaría de Movilidad de la Ciudad de México", "title": "Segundo Aviso por el que se establece el procedimiento denominado revista vehicular, correspondiente al año 2026, que consiste en la revisión documental, la inspección físico-mecánica y equipamiento auxiliar de las unidades que prestan el servicio de transporte de pasajeros público individual “Taxi” en la Ciudad de México", "page": 12, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/827afcfa75ebf29f14623be7e86a4a93.pdf#page=12"},
+    {"id": "827afcfa75-003", "issue": 1, "order": 3, "section": "CONVOCATORIAS DE LICITACIÓN Y FALLOS", "agency": "Agencia Digital de Innovación Pública de la Ciudad de México", "title": "Licitación pública nacional No. LPN-ADIP-001-2027.- Servicio integral de limpieza de interiores y exteriores, con suministro de materiales para el ejercicio 2027, en los inmuebles de la Agencia Digital de Innovación Pública de la Ciudad de México", "page": 21, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/827afcfa75ebf29f14623be7e86a4a93.pdf#page=21"},
+    {"id": "827afcfa75-004", "issue": 1, "order": 4, "section": null, "agency": null, "title": "Aviso", "page": 23, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/827afcfa75ebf29f14623be7e86a4a93.pdf#page=23"}
   ]
 }

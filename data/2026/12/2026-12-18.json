@@ -2,11 +2,12 @@
   "schema_version": 1,
   "date": "2026-12-18",
   "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
-  "total_issues": 2,
+  "total_issues": 3,
   "total_entries": 14,
   "issues": [
     {"number": "2013", "catalog_number": "2013", "label": "Gaceta ordinaria", "kind": "ordinaria", "pages": 88, "has_index": true, "entries": 14, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/1adccc12e08225cc6e851e8814569646.pdf"},
-    {"number": "2013", "catalog_number": "2013", "label": "Anexo I", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/2dba027205db207e8b75722a0168f0e9.pdf"}
+    {"number": "2013", "catalog_number": "2013", "label": "ANEXO 1", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/a7757aabde47df8acc26f9866b199c9b.pdf"},
+    {"number": "2013", "catalog_number": "2013", "label": "ANEXO 2", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/63894fbb073e3c89d661760207a3cf43.pdf"}
   ],
   "entries": [
     {"id": "1adccc12e0-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Jefatura de Gobierno de la Ciudad de México", "title": "Acuerdo por el que se implementa la red de atención, cuidados y construcción de autonomía para personas en situación de calle en los centros de atención, cuidado e integración social (CACIS), a cargo de la Secretaría de Bienestar e Igualdad Social de la Ciudad de México y la Secretaría de Salud Pública de la Ciudad de México", "page": 4, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/1adccc12e08225cc6e851e8814569646.pdf#page=4"},

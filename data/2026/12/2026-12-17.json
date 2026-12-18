@@ -2,11 +2,12 @@
   "schema_version": 1,
   "date": "2026-12-17",
   "source": "https://data.consejeria.cdmx.gob.mx/BusquedaGaceta/operation/BusquedaGaceta.zul",
-  "total_issues": 2,
+  "total_issues": 3,
   "total_entries": 18,
   "issues": [
     {"number": "2012", "catalog_number": "2012", "label": "Gaceta Oficial", "kind": "ordinaria", "pages": 32, "has_index": true, "entries": 14, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf"},
-    {"number": "2012 Bis", "catalog_number": "2012", "label": "Gaceta Oficial Bis", "kind": "bis", "pages": 24, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/827afcfa75ebf29f14623be7e86a4a93.pdf"}
+    {"number": "2012 Bis", "catalog_number": "2012", "label": "Gaceta Oficial Bis", "kind": "bis", "pages": 24, "has_index": true, "entries": 4, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/827afcfa75ebf29f14623be7e86a4a93.pdf"},
+    {"number": "2012", "catalog_number": "2012", "label": "ANEXO ALVARO OBREGÓN", "kind": "anexo", "pages": null, "has_index": false, "entries": 0, "pdf_url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/e5509d19aecf21c621ec3e3def5502f0.pdf"}
   ],
   "entries": [
     {"id": "b30f4bfbca-001", "issue": 0, "order": 1, "section": "PODER EJECUTIVO", "agency": "Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México", "title": "Acuerdo mediante el cual se modifica el sistema de datos personales denominado “Acreditación de la educación media superior por examen único y proceso modular”", "page": 3, "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/b30f4bfbcafaf029fc85419bb58393a0.pdf#page=3"},
